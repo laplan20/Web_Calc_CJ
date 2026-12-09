@@ -1,0 +1,114 @@
+{
+  "dist/app.js": [
+    {
+      "start": 4242,
+      "end": 4330,
+      "current": "return UiLifecycle.run('persist',persistState,this,arguments);}\nfunction persistState(){",
+      "previous": ""
+    },
+    {
+      "start": 4788,
+      "end": 4866,
+      "current": "return UiLifecycle.run('go',goSection,this,arguments);}\nfunction goSection(n){",
+      "previous": ""
+    },
+    {
+      "start": 16258,
+      "end": 16299,
+      "current": "UiScreens.render(page,globalThis))return;",
+      "previous": "page===20){renderProcessGraph();return}if(page===19){renderInstallation();return}if(page===18){renderProjects();return}if(page===12){renderVariants();return}if(page===13){renderTarget();return}if(page===14){renderStockPlan();return}if(page===15){renderBreakdown();return}if(page===16){renderPriceSources();return}if(page===17){renderCloud();return}if(page===11){renderPurchases();return}if(page===7){renderLibrary();return}if(page===8){renderQuote();return}if(page===9){renderQuoteHistory();return}if(page===10){renderIssued();return}if(page===5){renderAnalytics();return}if(page===6){renderCatalog();return}\n if(page===4){renderResult();return}"
+    },
+    {
+      "start": 25875,
+      "end": 25966,
+      "current": "return UiLifecycle.run('editLine',editLineForm,this,arguments);}\nfunction editLineForm(id){",
+      "previous": ""
+    },
+    {
+      "start": 32088,
+      "end": 32187,
+      "current": "return UiLifecycle.run('commitLine',commitLineForm,this,arguments);}\nfunction commitLineForm(e,id){",
+      "previous": ""
+    }
+  ],
+  "dist/production-model-ui.js": [
+    {
+      "start": 44714,
+      "end": 45455,
+      "current": "Picker=picker,previousAdd=addCatalog,previousManual=addManual;picker=function(kind){if(state.engineVersion===ProductionModelCore.VERSION&&kind==='work')productionCatalog();else previousPicker(kind);};addCatalog=function(id){const record=CATALOG.find(x=>x.id===id);if(state.engineVersion===ProductionModelCore.VERSION&&record?.kind==='work')productionAddCatalogWork(record);else previousAdd(id);};addManual=function(kind){if(state.engineVersion===ProductionModelCore.VERSION&&kind==='work')productionNewOperation();else previousManual(kind);};UiLifecycle.use('editLine','production-editor',70,function(next,id){const index=state.lines.findIndex(l=>l.id===id);if(index>=0&&state.lines[index].production){productionEdit(index);return;}next();})",
+      "previous": "Edit=editLine,previousPicker=picker,previousAdd=addCatalog,previousManual=addManual;picker=function(kind){if(state.engineVersion===ProductionModelCore.VERSION&&kind==='work')productionCatalog();else previousPicker(kind);};addCatalog=function(id){const record=CATALOG.find(x=>x.id===id);if(state.engineVersion===ProductionModelCore.VERSION&&record?.kind==='work')productionAddCatalogWork(record);else previousAdd(id);};addManual=function(kind){if(state.engineVersion===ProductionModelCore.VERSION&&kind==='work')productionNewOperation();else previousManual(kind);};editLine=function(id){const index=state.lines.findIndex(l=>l.id===id);if(index>=0&&state.lines[index].production){productionEdit(index);return;}previousEdit(id);}"
+    }
+  ],
+  "dist/workspace.js": [
+    {
+      "start": 3080,
+      "end": 3096,
+      "current": "UiScreens.groups",
+      "previous": "[\n    ['Расчёт изделия',[[0,'1 · Заказ'],[1,'2 · Материалы и детали'],[2,'3 · Изготовление'],[19,'4 · Монтаж'],[4,'5 · Проверка и цена']]],\n    ['Изделия и КП',[[7,'База изделий'],[8,'Коммерческое предложение'],[9,'Реестр КП'],[18,'Реестр проектов']]],\n    ['Дополнительные инструменты',[[5,'Аналитика партии'],[12,'Сравнение вариантов'],[13,'Целевая цена'],[14,'План закупки'],[15,'Структура стоимости']]],\n    ['Настройки и данные',[[6,'Справочники'],[11,'Закупочные цены'],[16,'Источники цен'],[17,'Сервер и копии']]]\n  ]"
+    },
+    {
+      "start": 4181,
+      "end": 4237,
+      "current": "UiLifecycle.after('go','workspace-route',10,function(n){",
+      "previous": "const previousGo=go;\n  go=function(n){\n    previousGo(n);"
+    },
+    {
+      "start": 4420,
+      "end": 4421,
+      "current": ")",
+      "previous": ""
+    },
+    {
+      "start": 4557,
+      "end": 4601,
+      "current": "UiScreens.canRestore(n)&&n!==page){goSection",
+      "previous": "([3,20].includes(n)||groups.some(([,items])=>items.some(([id])=>id===n)))&&n!==page){previousGo"
+    },
+    {
+      "start": 4785,
+      "end": 4848,
+      "current": "UiLifecycle.after('editLine','advanced-fields',60,function(id){",
+      "previous": "const previousEdit=editLine;\n  editLine=function(id){\n    previousEdit(id);"
+    },
+    {
+      "start": 5948,
+      "end": 5949,
+      "current": ")",
+      "previous": ""
+    }
+  ],
+  "dist/workflow.js": [
+    {
+      "start": 106,
+      "end": 174,
+      "current": "UiScreens.phases;\nfunction workflowPhase(n){return UiScreens.phase(n",
+      "previous": "[{label:'Заказ',pages:[0]},{label:'Материалы и детали',pages:[1]},{label:'Изготовление',pages:[2,20]},{label:'Монтаж',pages:[19]},{label:'Проверка и цена',pages:[3,4]}];\nfunction workflowPhase(n){return workflowPhases.findIndex(x=>x.pages.includes(n)"
+    }
+  ],
+  "dist/review-ui.js": [
+    {
+      "start": 83,
+      "end": 905,
+      "current": "\nUiLifecycle.use('cleanCalculation','review-fields',10,function(next,s){const c=next();for(const k of ['royalty','requiredServices','typicalProduct','approval'])if(s[k]!==undefined)c[k]=structuredClone(s[k]);c.lines.forEach((l,i)=>{l.costCategory=s.lines[i].costCategory||'';l.pricingMode=s.lines[i].pricingMode||'cost';l.normNote=s.lines[i].normNote||'';for(const k of ['basePrice','baseUnit','sourceFormula','sourceParameters','sourceFinalCost','physicalQuantity','physicalUnit','productivity','productivityUnit','productivityStatus','unitChangeNotice','workshop','productionOrder'])if(s.lines[i][k]!==undefined)l[k]=structuredClone(s.lines[i][k]);});if(s.archive&&s.archive.signature===CalculationArchive.signature(s)){c.archive=structuredClone(s.archive);c.archive.signature=CalculationArchive.signature(c)}return c;})",
+      "previous": "const reviewOriginalClean=cleanCalculation;\ncleanCalculation=function(s){const c=reviewOriginalClean(s);for(const k of ['royalty','requiredServices','typicalProduct','approval'])if(s[k]!==undefined)c[k]=structuredClone(s[k]);c.lines.forEach((l,i)=>{l.costCategory=s.lines[i].costCategory||'';l.pricingMode=s.lines[i].pricingMode||'cost';l.normNote=s.lines[i].normNote||'';for(const k of ['basePrice','baseUnit','sourceFormula','sourceParameters','sourceFinalCost','physicalQuantity','physicalUnit','productivity','productivityUnit','productivityStatus','unitChangeNotice','workshop','productionOrder'])if(s.lines[i][k]!==undefined)l[k]=structuredClone(s.lines[i][k]);});if(s.archive&&s.archive.signature===CalculationArchive.signature(s)){c.archive=structuredClone(s.archive);c.archive.signature=CalculationArchive.signature(c)}return c;}"
+    },
+    {
+      "start": 1242,
+      "end": 1551,
+      "current": "\nUiLifecycle.use('persist','review-approval',10,function(next){if(state.approval&&!ReviewCore.approved(state))delete state.approval;next();if(!window.draftSaveFailed)$('saveState').textContent='Черновик сохранён в этом браузере';if(typeof cloudReady!=='undefined'&&cloudReady){cloudDirty++;scheduleCloud();}})",
+      "previous": "const reviewPersist=persist;\npersist=function(){if(state.approval&&!ReviewCore.approved(state))delete state.approval;reviewPersist();if(!window.draftSaveFailed)$('saveState').textContent='Черновик сохранён в этом браузере';if(typeof cloudReady!=='undefined'&&cloudReady){cloudDirty++;scheduleCloud();}}"
+    },
+    {
+      "start": 10429,
+      "end": 12146,
+      "current": "\nUiLifecycle.after('editLine','review-fields',10,function(id){const oldCategory=$('l-category');if(oldCategory?.closest)oldCategory.closest('.field').remove();const l=editableLine(id);if(!l||!$('lineForm'))return;if(l.kind==='material')$('lineForm').insertAdjacentHTML('afterbegin',materialGroupingField(l));if(l.kind==='work'){$('lineForm').insertAdjacentHTML('afterbegin',`<div class=\"field\"><label for=\"reviewCategory\">Назначение работы</label><select id=\"reviewCategory\">${[['production','Изготовление'],['design','Проектирование'],['installation','Монтаж'],['delivery','Доставка заказчику']].map(([k,n])=>`<option value=\"${k}\" ${ReviewCore.category(l)===k?'selected':''}>${n}</option>`).join('')}</select></div><div class=\"field\"><label for=\"reviewPricing\">Способ задания цены</label><select id=\"reviewPricing\"><option value=\"cost\">Затрата компании — начислить накладные, наценку и НДС</option><option value=\"client\" ${l.pricingMode==='client'?'selected':''}>Готовая цена заказчику с НДС — без начислений сверху</option></select></div><p class=\"small\">Для готовой цены на партию выберите «Ко всей партии» и объём 1. Её внутренние затраты неизвестны и не включаются в прибыль.</p><div class=\"field\"><label for=\"reviewNorm\">Основание нормы / что включено в ставку</label><input id=\"reviewNorm\" value=\"${esc(l.normNote||'')}\" placeholder=\"Часы, число слоёв, включённые расходники…\"></div>`);}});\n\nUiLifecycle.use('commitLine','review-fields',10,function(next,e,id){const l=editableLine(id);const extra=$('reviewPricing')?{pricingMode:$('reviewPricing').value,costCategory:$('reviewCategory').value,normNote:$('reviewNorm').value}:null;next();if(!$('modal').open&&extra){Object.assign(l,extra);persist();render();}})",
+      "previous": "const reviewEdit=editLine;\neditLine=function(id){reviewEdit(id);const oldCategory=$('l-category');if(oldCategory?.closest)oldCategory.closest('.field').remove();const l=editableLine(id);if(!l||!$('lineForm'))return;if(l.kind==='material')$('lineForm').insertAdjacentHTML('afterbegin',materialGroupingField(l));if(l.kind==='work'){$('lineForm').insertAdjacentHTML('afterbegin',`<div class=\"field\"><label for=\"reviewCategory\">Назначение работы</label><select id=\"reviewCategory\">${[['production','Изготовление'],['design','Проектирование'],['installation','Монтаж'],['delivery','Доставка заказчику']].map(([k,n])=>`<option value=\"${k}\" ${ReviewCore.category(l)===k?'selected':''}>${n}</option>`).join('')}</select></div><div class=\"field\"><label for=\"reviewPricing\">Способ задания цены</label><select id=\"reviewPricing\"><option value=\"cost\">Затрата компании — начислить накладные, наценку и НДС</option><option value=\"client\" ${l.pricingMode==='client'?'selected':''}>Готовая цена заказчику с НДС — без начислений сверху</option></select></div><p class=\"small\">Для готовой цены на партию выберите «Ко всей партии» и объём 1. Её внутренние затраты неизвестны и не включаются в прибыль.</p><div class=\"field\"><label for=\"reviewNorm\">Основание нормы / что включено в ставку</label><input id=\"reviewNorm\" value=\"${esc(l.normNote||'')}\" placeholder=\"Часы, число слоёв, включённые расходники…\"></div>`);}}\nconst reviewCommit=commitLine;\ncommitLine=function(e,id){const l=editableLine(id);const extra=$('reviewPricing')?{pricingMode:$('reviewPricing').value,costCategory:$('reviewCategory').value,normNote:$('reviewNorm').value}:null;reviewCommit(e,id);if(!$('modal').open&&extra){Object.assign(l,extra);persist();render();}}"
+    },
+    {
+      "start": 14866,
+      "end": 14931,
+      "current": "\nUiLifecycle.after('persist','working-draft',20,saveWorkingDraft)",
+      "previous": "const reviewPersistDraft=persist;\npersist=function(){reviewPersistDraft();saveWorkingDraft();}"
+    }
+  ]
+}

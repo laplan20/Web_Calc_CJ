@@ -1,0 +1,20 @@
+{
+  "name": "izdelie-calculator",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:react": "node build-react.cjs",
+    "check": "node run-checks.cjs",
+    "build": "node build-worker.cjs"
+  },
+  "dependencies": {
+    "@tanstack/react-table": "^8.21.3",
+    "@xyflow/react": "^12.10.0",
+    "react": "^19.2.0",
+    "react-aria-components": "^1.22.1",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,6 @@
+.ux-quantity{width:110px;max-width:100%;min-height:44px;padding:8px;font:inherit}
+.ux-quantity-block{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;flex:1}
+.ux-quantity-block .source{white-space:normal;line-height:1.45}
+@media(max-width:900px){.material-table td[data-label="Нужно"]{align-items:flex-start}.material-table .ux-quantity-block{align-items:flex-end;text-align:right}.material-table .ux-quantity-block .source{width:100%}}
+@media(max-width:700px){.ux-quantity{width:96px;font-size:16px}}
+@media print{.ux-quantity{border:0;padding:0;min-height:0}}

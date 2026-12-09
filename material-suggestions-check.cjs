@@ -1,0 +1,45 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict'),crypto=require('crypto');
+const core=require('./dist/material-suggestions-core.js');const context={window:{}};vm.createContext(context);vm.runInContext(fs.readFileSync('dist/catalog.js','utf8'),context);const catalog=context.window.CATALOG;
+for(const name of ['Доска сосновая','Брус 100×100','Фанера берёзовая','Палубная доска, лиственница'])assert.equal(core.family({kind:'material',name},catalog),'wood',name);
+for(const name of ['Лист стальной г/к 4 мм','Труба профильная 40х40 Ст3','Труба стальная квадратная 20х20'])assert.equal(core.family({kind:'material',name},catalog),'steel',name);
+for(const name of ['Труба профильная нержавеющая AISI 304','Труба профильная оцинкованная','Лист алюминиевый г/к','Труба профильная 09Г2С','Краска для дерева Sikkens','Лист стальной х/к'])assert.equal(core.family({kind:'material',name},catalog),'',name);
+const source={kind:'material',name:'Доска сосновая',group:'Сиденье',scope:'unit'},groups=core.groups([source,{...source,name:'Брус'}, {...source,scope:'batch'}],catalog);assert.equal(groups.length,2);
+for(const rule of [...core.RULES.wood,...core.RULES.steel]){const options=core.options(rule,catalog);assert(options.length>0,rule.key);if(!rule.custom)assert.equal(options.length,rule.ids.length);}
+const cut=core.options(core.RULES.wood.find(r=>r.key==='crosscut'),catalog)[0];assert.equal(cut.price,null);assert.equal(cut.unit,'н/ч');
+const finish=core.options(core.RULES.wood.find(r=>r.key==='finish'),catalog)[0];const existing={...finish,catalogId:finish.id,group:'Сиденье',scope:'unit'};assert(core.exists([existing],finish,'Сиденье','unit'));assert(!core.exists([existing],finish,'Спинка','unit'));assert(!core.exists([existing],finish,'Сиденье','batch'));
+const schema=require('./dist/domain-schema.js'),engine=require('./dist/engine.js'),review=require('./dist/review-core.js');review.install(engine);
+const s={version:1,engineVersion:'cost-review-v1',name:'Образец',code:'',client:'',notes:'',type:'Сервисные работы',scope:'Сервис',qty:2,overhead:7,transport:6,markup:40,vat:22,lines:[{id:'work-1',kind:'work',name:'Монтаж',unit:'ч',price:100,qty:3,reserve:0,pack:1,scope:'batch',allocation:'whole',group:'Монтаж',costCategory:'installation',confirmed:true}],requiredServices:{installation:true},installationSpec:{notes:'Крепление к бетонному основанию',reviewed:true}};
+assert.equal(schema.calculation(s),s);assert.equal(core.installationLines(s).length,1);assert.equal(core.installationNotice(s),'');assert(core.installationNotice({...s,installationSpec:undefined}));assert(review.requirements({...s,installationSpec:{notes:'',reviewed:false}}).some(x=>x.includes('спецификацию')));
+assert.throws(()=>schema.calculation({...s,installationSpec:{notes:12,reviewed:true}}));assert.throws(()=>schema.calculation({...s,lines:[{...s.lines[0],installation:'yes'}]}));const a=engine.calculate(s),b=engine.calculate({...s,installationSpec:undefined});assert.equal(a.total,b.total);assert.equal(a.W,300);s.approval={signature:review.signature(s)};assert(review.approved(s));s.installationSpec.notes+='; анкеры';assert(!review.approved(s));
+// Load the actual browser script order with a small DOM adapter, then exercise state and archival flows.
+const elements=new Map(),store=new Map();const element=()=>({innerHTML:'',textContent:'',style:{},value:'',open:false,append(){},prepend(){},insertAdjacentHTML(){},querySelectorAll(){return []},setAttribute(){},focus(){},showModal(){this.open=true},close(){this.open=false}});
+const ctx={console,crypto,structuredClone,TextEncoder,Intl,Date,Math,JSON,Map,Set,WeakMap,Number,String,Object,Array,Blob,URL,setTimeout(){},clearTimeout(){},location:{protocol:'file:'},document:{getElementById(id){if(!elements.has(id))elements.set(id,element());return elements.get(id)},createElement:element,querySelectorAll(){return []},body:{append(){}}},localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},fetch:async()=>{throw Error('offline')},navigator:{onLine:true},addEventListener(){},matchMedia:()=>({matches:false}),scrollTo(){}};ctx.window=ctx;vm.createContext(ctx);
+for(const [,file] of fs.readFileSync('dist/index.html','utf8').matchAll(/<script src="([^"]+)"/g))vm.runInContext(fs.readFileSync('dist/'+file,'utf8'),ctx,{filename:file});
+ctx.testState=structuredClone(s);vm.runInContext(`state=testState;delete state.approval;state.installationSpec={notes:'Анкеры к бетонному основанию',reviewed:false};installationSetting('reviewed',true);if(!state.installationSpec.reviewed)throw Error('Review failed');const copy=cleanCalculation(state);if(!copy.installationSpec.reviewed)throw Error('Spec lost on clean');state.lines[0].qty=5;persist();if(state.installationSpec.reviewed)throw Error('Changed quantity did not revoke review');state=copy;persist();if(!state.installationSpec.reviewed)throw Error('Clean changed content signature');const frozen=CalculationArchive.capture(state);if(!frozen.installationSpec.notes)throw Error('Archive lost spec');page=19;render();if(!$('app').innerHTML.includes('Монтажная спецификация'))throw Error('Installation screen missing');`,ctx);
+vm.runInContext(`const mountingMaterial={...lineFrom(),kind:'material',name:'Монтажный анкер',installation:true,group:'Монтаж',scope:'batch',qty:4,price:20};state.lines.push(mountingMaterial);const withMaterial=cleanCalculation(state);if(!withMaterial.lines.some(l=>l.installation===true))throw Error('Material assignment lost');state.installationSpec.notes='PRIVATE-INSTALLATION-NOTE';if(clientDocument(CostEngine.calculate(state)).includes('PRIVATE-INSTALLATION-NOTE'))throw Error('Internal conditions leaked to client');installationSetting('notes','Обновлённые условия');if(state.installationSpec.notes!=='Обновлённые условия'||state.installationSpec.reviewed)throw Error('Notes were not saved immediately');`,ctx);
+console.log('Material suggestions: wood/steel classification and exclusions, catalog prices, missing mitre rate, group/scope deduplication, installation validation, unchanged totals, persistence, archives, client privacy and review invalidation passed.');
+
+// Installation is an explicit purpose, independent of the name, material type and quantity scope.
+const mounting={...s,approval:undefined,lines:[
+ {...s.lines[0],id:'mount-work',qty:3},
+ {...s.lines[0],id:'anchors',kind:'material',name:'Анкеры',costCategory:'',installation:true,qty:5,price:20,pack:4},
+ {...s.lines[0],id:'adhesive',kind:'material',name:'Монтажный состав',costCategory:'',installation:true,scope:'unit',qty:1,price:10},
+ {...s.lines[0],id:'factory-bolts',kind:'material',name:'Крепёж для изготовления',costCategory:'',qty:100,price:1}
+]};
+const mountBefore=JSON.stringify(mounting),mountResult=engine.calculate(mounting),mountSummary=core.installationSummary(mounting,mountResult);
+assert.equal(mountSummary.work.known,300);assert.equal(mountSummary.materials.known,180);assert.equal(mountSummary.total.known,480);
+assert.equal(mountSummary.total.count,3);assert.equal(JSON.stringify(mounting),mountBefore);
+assert.equal(engine.calculate({...mounting,lines:mounting.lines.map(l=>({...l,installation:false}))}).total,mountResult.total,'Purpose must not add a second charge');
+const savedRows=structuredClone(mountResult.rows);savedRows.find(l=>l.id==='anchors').amount=777;
+assert.equal(core.installationSummary({...mounting,lines:[]},{rows:savedRows}).materials.known,797,'Use archived result amounts');
+const missing=structuredClone(mountResult);missing.rows.find(l=>l.id==='anchors').amount=null;
+assert.equal(core.installationSummary(mounting,missing).materials.missing,1);assert.equal(core.installationSummary(mounting,missing).materials.known,20);
+const zeroMount=structuredClone(mountResult);zeroMount.rows.find(l=>l.id==='anchors').amount=0;
+assert.equal(core.installationSummary(mounting,zeroMount).materials.missing,0);
+const serviceRows=[{kind:'work',name:'Монтаж',production:{definition:{scope:'product_manufacturing'}}},{kind:'work',name:'Работа',production:{definition:{scope:'construction'}}},{kind:'material',name:'Анкеры',installation:true},{kind:'material',name:'Монтажный клей'}];
+assert.deepEqual(core.installationLines({lines:serviceRows}),[serviceRows[1],serviceRows[2]]);
+const prodSummary=core.installationSummary({engineVersion:'production-v1'},{rows:[{...serviceRows[1],amount:1000,plannedCost:100},{...serviceRows[2],amount:500,plannedCost:null},{...serviceRows[1],amount:300,plannedCost:300,displayOnly:true},{...serviceRows[1],amount:200,plannedCost:200,excluded:true}]});
+assert.equal(prodSummary.total.known,100);assert.equal(prodSummary.total.missing,1);assert.equal(prodSummary.total.count,2);
+const fixedSummary=core.installationSummary({}, {rows:[{kind:'work',costCategory:'installation',amount:123,pricingMode:'client'}]});
+assert.equal(fixedSummary.total.count,1);assert.equal(fixedSummary.total.missing,1);assert.equal(fixedSummary.client.length,1);
+console.log('Installation totals: batch/unit quantities, purchase packs, explicit purpose, archive amounts, unknown/zero, excluded/parent rows and resource costs passed.');

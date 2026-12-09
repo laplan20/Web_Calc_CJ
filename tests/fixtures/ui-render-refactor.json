@@ -1,0 +1,276 @@
+{
+  "dist/app.js": [
+    {
+      "start": 14618,
+      "end": 14689,
+      "current": "(){return UiRender.run(renderPage,this,arguments);}\nfunction renderPage",
+      "previous": ""
+    }
+  ],
+  "dist/production-model-ui.js": [
+    {
+      "start": 44714,
+      "end": 44714,
+      "current": "",
+      "previous": "Render=render,previous"
+    },
+    {
+      "start": 45441,
+      "end": 45444,
+      "current": "UiR",
+      "previous": "r"
+    },
+    {
+      "start": 45449,
+      "end": 45478,
+      "current": ".after('production-model',80,",
+      "previous": "="
+    },
+    {
+      "start": 45489,
+      "end": 45489,
+      "current": "",
+      "previous": "previousRender();"
+    },
+    {
+      "start": 46015,
+      "end": 46016,
+      "current": ")",
+      "previous": ""
+    }
+  ],
+  "dist/workspace.js": [
+    {
+      "start": 2065,
+      "end": 2066,
+      "current": "U",
+      "previous": "const prev"
+    },
+    {
+      "start": 2067,
+      "end": 2067,
+      "current": "",
+      "previous": "ous"
+    },
+    {
+      "start": 2073,
+      "end": 2075,
+      "current": ".a",
+      "previous": "=render;\n  render="
+    },
+    {
+      "start": 2076,
+      "end": 2076,
+      "current": "",
+      "previous": "unc"
+    },
+    {
+      "start": 2077,
+      "end": 2077,
+      "current": "",
+      "previous": "ion(){previousRend"
+    },
+    {
+      "start": 2080,
+      "end": 2104,
+      "current": "'workspace-overview',40,",
+      "previous": ");"
+    },
+    {
+      "start": 2127,
+      "end": 2127,
+      "current": "",
+      "previous": "("
+    },
+    {
+      "start": 2128,
+      "end": 2128,
+      "current": "",
+      "previous": ";}"
+    },
+    {
+      "start": 4461,
+      "end": 4462,
+      "current": "U",
+      "previous": "const prev"
+    },
+    {
+      "start": 4463,
+      "end": 4463,
+      "current": "",
+      "previous": "ous"
+    },
+    {
+      "start": 4469,
+      "end": 4473,
+      "current": ".aft",
+      "previous": "=rend"
+    },
+    {
+      "start": 4475,
+      "end": 4479,
+      "current": "('wo",
+      "previous": ";\n  "
+    },
+    {
+      "start": 4480,
+      "end": 4485,
+      "current": "kspac",
+      "previous": ""
+    },
+    {
+      "start": 4486,
+      "end": 4487,
+      "current": "-",
+      "previous": ""
+    },
+    {
+      "start": 4488,
+      "end": 4493,
+      "current": "aviga",
+      "previous": "der=func"
+    },
+    {
+      "start": 4497,
+      "end": 4502,
+      "current": "',50,",
+      "previous": "(){previousRender();"
+    },
+    {
+      "start": 4509,
+      "end": 4509,
+      "current": "",
+      "previous": "("
+    },
+    {
+      "start": 4510,
+      "end": 4510,
+      "current": "",
+      "previous": ";}"
+    }
+  ],
+  "dist/workflow.js": [
+    {
+      "start": 1077,
+      "end": 1078,
+      "current": "U",
+      "previous": "const prev"
+    },
+    {
+      "start": 1079,
+      "end": 1080,
+      "current": "R",
+      "previous": "ous=r"
+    },
+    {
+      "start": 1085,
+      "end": 1089,
+      "current": ".aft",
+      "previous": ";\n rend"
+    },
+    {
+      "start": 1091,
+      "end": 1106,
+      "current": "('workflow',60,",
+      "previous": "="
+    },
+    {
+      "start": 1117,
+      "end": 1117,
+      "current": "",
+      "previous": "previous();"
+    },
+    {
+      "start": 2162,
+      "end": 2163,
+      "current": ")",
+      "previous": ""
+    }
+  ],
+  "dist/review-ui.js": [
+    {
+      "start": 3684,
+      "end": 3689,
+      "current": "\nUiRe",
+      "previous": "co"
+    },
+    {
+      "start": 3690,
+      "end": 3696,
+      "current": "der.af",
+      "previous": "s"
+    },
+    {
+      "start": 3697,
+      "end": 3701,
+      "current": "er('",
+      "previous": " "
+    },
+    {
+      "start": 3707,
+      "end": 3712,
+      "current": "',10,",
+      "previous": "Render=render;\nrender="
+    },
+    {
+      "start": 3723,
+      "end": 3723,
+      "current": "",
+      "previous": "reviewRender();"
+    },
+    {
+      "start": 5895,
+      "end": 5896,
+      "current": ")",
+      "previous": ""
+    },
+    {
+      "start": 18009,
+      "end": 18011,
+      "current": "\nU",
+      "previous": "const rev"
+    },
+    {
+      "start": 18012,
+      "end": 18012,
+      "current": "",
+      "previous": "ew"
+    },
+    {
+      "start": 18018,
+      "end": 18027,
+      "current": ".after('m",
+      "previous": "M"
+    },
+    {
+      "start": 18033,
+      "end": 18035,
+      "current": "-p",
+      "previous": "="
+    },
+    {
+      "start": 18036,
+      "end": 18038,
+      "current": "ic",
+      "previous": ""
+    },
+    {
+      "start": 18039,
+      "end": 18045,
+      "current": "s',20,",
+      "previous": "nder;\nrender="
+    },
+    {
+      "start": 18056,
+      "end": 18056,
+      "current": "",
+      "previous": "reviewRenderMonthly();"
+    },
+    {
+      "start": 18215,
+      "end": 18216,
+      "current": ")",
+      "previous": ""
+    }
+  ]
+}

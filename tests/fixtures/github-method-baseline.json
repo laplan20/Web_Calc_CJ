@@ -1,0 +1,16 @@
+{
+  "source": "Dnlskvkh/_CJ_Product-calcualtion",
+  "commit": "67fad84edae5e1cf83f00204e1cae7b3a0c1db64",
+  "ui": {
+    "dist/app.js": "a890d5884f79cf822987fb1016759f950fdb4a2ff0c9ac39ab1600fcfbd1b4d7",
+    "dist/production-model-ui.js": "e94f328b60dcf8ef01d467f93a9cea331749912cb38bc3c8f4f505cb055f1ae3",
+    "dist/workspace.js": "8dc88fe7541223cd77617afbeadc8f495d0003970777cfd397cde64a7e0b7974",
+    "dist/workflow.js": "ba1896c1704103f14a8780575e3f69153542663ec87c8cbec1cfee48b76ce91e",
+    "dist/review-ui.js": "c9fe24eb4d7071764122473ed813c10cbe8fd097fb1775743c5d8431e61115ae",
+    "dist/style.css": "0e37a9f213bac72f2dcd9ac3931a88fa2becf560b972f6cdbefa5654ceb9cc9c",
+    "dist/production-model.css": "e23c08221a1becf46fde468490b91c3980ecefb5a87aa528a628c0e09b1ec8f0"
+  },
+  "engine": "9ee46011be3712700b1f6116f50621cbe11413eebbfe377dce700b56fc76e4f6",
+  "review": "1386f0ec8fce8237591cdaa46eff91bad37d062a4cee96629fa2ec5d6ff85d6f",
+  "nonPriceProductionCatalog": "e931c4684dcb6b1e7af88f95ed39c2dd3662885a403458c97ccea025ee61c143"
+}

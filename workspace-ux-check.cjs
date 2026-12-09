@@ -1,0 +1,27 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),Module=require('node:module');
+const harness=fs.readFileSync('production-ui-check.cjs','utf8'),boundary=harness.indexOf('\nrun(`');
+const scenarios=`
+run('state=blank();state.lines=[{...lineFrom(CATALOG.find(x=>x.kind==="material")),qty:1,price:null}];const uxBefore=JSON.stringify(state),uxResult=CostEngine.calculate(state);');
+assert.equal(run('workspacePricePresentation(state,uxResult).status'),'Расчёт неполный');
+assert.ok(run('workspacePricePresentation(state,uxResult).label').includes('Известная часть'));
+assert.equal(run('JSON.stringify(state)'),run('uxBefore'));
+run('state.lines[0].price=0;const uxZero=CostEngine.calculate(state);');
+assert.equal(run('workspacePricePresentation(state,uxZero).value'),run('money(uxZero.unit)'));
+assert.ok(run('workspacePricePresentation(state,uxZero).label').includes('с НДС'));
+run('state=blank();Object.assign(state,{engineVersion:"production-v1",markup:40,vat:0,overhead:0,transport:0});const uxDefinition=structuredClone(PRODUCTION_CATALOG.operations.find(d=>d.source_work_id===112));uxDefinition.cost_model={unit_cost:null};uxDefinition.resource_costing=false;state.lines=[ProductionModelCore.makeLine(uxDefinition,"ux-operation",{quantity:120})];const uxProduction=CostEngine.calculate(state),uxProductionBefore=JSON.stringify(state);');
+assert.ok(!run('workspacePricePresentation(state,uxProduction).label').includes('НДС'));
+assert.ok(run('workspacePricePresentation(state,uxProduction).status').includes('себестоимость неполная'));
+run('page=4;productionResult()');
+assert.ok(elements.get('app').innerHTML.includes('id="readiness-tasks"'));
+assert.ok(elements.get('app').innerHTML.includes('Проверить затраты'));
+assert.ok(elements.get('app').innerHTML.includes('Цена продажи за партию'));
+run('const uxTasks=readinessTasks(),uxCostTask=uxTasks.findIndex(t=>t.message.includes("плановые затраты"));readinessOpen(uxCostTask);');
+assert.equal(run('productionDraft.id'),'ux-operation');
+assert.equal(run('JSON.stringify(state)'),run('uxProductionBefore'));
+const core=require('./dist/readiness-core.js');
+const duplicates={lines:[{id:'a',name:'Одинаковое имя',kind:'work'},{id:'b',name:'Одинаковое имя',kind:'work'}]};
+assert.equal(core.tasks(duplicates,{errors:['Одинаковое имя: стоимость отсутствует']})[0].index,-1);
+assert.equal(core.tasks({lines:[{id:'site',name:'Монтаж',kind:'work',production:{definition:{scope:'site_installation'}}}]},{errors:['Монтаж: стоимость отсутствует']})[0].page,19);
+console.log('PASS: incomplete/zero/production price labels, production cost tasks, editor routing, duplicate safety and read-only rendering.');
+`;
+const check=new Module(__filename+'-harness',module);check.filename=__filename+'-harness';check.paths=module.paths;check._compile(harness.slice(0,boundary)+scenarios,check.filename);

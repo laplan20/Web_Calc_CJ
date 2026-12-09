@@ -1,0 +1,24 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),Module=require('node:module');
+const harness=fs.readFileSync('production-ui-check.cjs','utf8'),boundary=harness.indexOf('\nrun(`');
+const scenarios=`
+run('state=blank();page=2;const milling=operationRates().filter(r=>r.type==="milling");');
+assert.equal(run('milling.length'),3);
+assert.ok(run('milling.every(r=>r.mode==="tariff"&&r.rate===2181/60&&r.source.includes("Перечень_работ!F"))'));
+run('const picks=quickInputItems("work").filter(x=>x.operationRate);');
+assert.equal(run('picks.length'),3);assert.ok(run('picks.every(x=>x.advanced&&x.unit==="мин")'));
+const snapshot=run('JSON.stringify(state)');
+run('const oldDialog=operationDialog,oldApply=applyOperationRate;let opened;operationDialog=(id,type)=>{opened=type};applyOperationRate=()=>{opened+="/"+$("op-rate-profile").value};quickInputAdvanced("work",picks[0]);');
+assert.equal(run('opened'),'milling/'+run('picks[0].id'));assert.equal(run('JSON.stringify(state)'),snapshot);
+run('operationDialog=oldDialog;applyOperationRate=oldApply;');
+run('const savedRate={...milling[0],rate:50};localStorage.setItem(RateRepository.KEY,JSON.stringify({[savedRate.id]:savedRate}));');
+assert.equal(run('operationRates().filter(r=>r.type==="milling").length'),3);
+assert.equal(run('operationRates().find(r=>r.id===savedRate.id).rate'),50);
+run('const op=OperationRatesCore.apply({measure:60,pierces:0},milling[1]);');
+assert.equal(run('OperationsCore.calculate(op,2).total'),4362);
+run('localStorage.removeItem(RateRepository.KEY);state.engineVersion="production-v1";');
+assert.ok(run('quickInputItems("work").every(x=>x.production&&!x.operationRate)'));
+assert.ok(run('quickInputItems("work").some(x=>x.name.includes("Фанера 21")&&CatalogNormalization.matcher("фрезерование")(CatalogNormalization.search(x.search)))'));
+assert.ok(run('productionDefinitions().filter(d=>d.post_id==="P08").every(d=>productionSearchText(d).includes("фрезеровка"))'));
+console.log('PASS: CNC material rates, minute conversion, picker handoff, saved overrides and production method isolation.');
+`;
+const check=new Module(__filename+'-harness',module);check.filename=__filename+'-harness';check.paths=module.paths;check._compile(harness.slice(0,boundary)+scenarios,check.filename);

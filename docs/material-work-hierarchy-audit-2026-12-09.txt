@@ -1,0 +1,614 @@
+АУДИТ СПРАВОЧНИКОВ ДЛЯ ИЕРАРХИИ МАТЕРИАЛ → РАБОТЫ → РАСХОДНИКИ · 2026-12-09
+
+Встроенные справочники в порядке загрузки dist/index.html. Локальные и серверные пользовательские справочники не прочитаны.
+Проверены все встроенные строки. Полнота реального производства этим не подтверждается.
+Источник производственного справочника: Вложенный снимок 19.11.2026; актуальный Данные.xlsx недоступен
+
+{"catalog":3445,"materials":3255,"sourceWorks":190,"productionVariants":286,"fasteners":1406}
+Статусы вариантов: {"preliminary":272,"needs_review":13,"inactive":1}
+Сопоставление исходных работ: {"has_variants":142,"no_direct_mapping":39,"explicitly_excluded":9}
+
+ПАРАМЕТРЫ МАТЕРИАЛОВ: число положительных числовых значений в явных полях
+Раздел | Всего | Масса | Одна поверхность | Все поверхности | Объём | Толщина | Длина
+Металл | 580 | 510 | 312 | 276 | 274 | 162 | 312
+Древесина и фанера | 89 | 80 | 89 | 89 | 89 | 37 | 89
+Пластики и композиты | 59 | 0 | 0 | 0 | 0 | 0 | 0
+Крепёж и фурнитура | 1756 | 64 | 1 | 1 | 0 | 0 | 0
+Готовые комплектующие | 611 | 0 | 0 | 0 | 0 | 0 | 0
+ЛКМ и химия | 52 | 0 | 0 | 0 | 0 | 0 | 0
+Строительные материалы и покрытия | 79 | 41 | 0 | 0 | 0 | 0 | 0
+Производственные расходники и упаковка | 24 | 0 | 0 | 0 | 0 | 0 | 0
+Без группы | 5 | 0 | 0 | 0 | 0 | 0 | 0
+
+Это наличие полей, а не проверка геометрии. Пустые, текстовые и отсутствующие поля не заменяются нулями.
+Уточнение пользователя 09.12.2026: «Все поверхности» у досок включает торцы. Расхождения арифметики и справочника — вопросы к значениям, а не изменение смысла поля.
+Параметры некоторых материалов заданы на м.п., м², м³ или комплект. Нельзя читать их как параметры одной штуки.
+Поля поставщика «Профиль исходный», «Длина / формат» требуют отдельного разбора; в колонках выше не считаются нормализованной геометрией.
+Площади не обязательны для крепежа, химии и комплектующих; критерии полноты должны зависеть от выбранной работы.
+
+КРЕПЁЖ: подсказки из наименования и описания материала
+{"unspecified":835,"stainless":536,"zinc_coated":35}
+Неуказанное покрытие не означает оцинкованное. Материал и покрытие должны храниться раздельно.
+Размер, шаг резьбы, стандарт, исполнение и прочность не представлены единым набором структурированных полей.
+Шайбы встречаются с диаметром отверстия в названии, гайки — с обозначением резьбы. Подбор по равенству чисел недопустим.
+
+ПОЛНЫЙ СПИСОК ПРОИЗВОДСТВЕННЫХ ВАРИАНТОВ ПО ПОСТАМ
+
+P01 · Гидроабразивная резка · 16
+Р83 | Чертежи для гидроабразивной резки | м контура | product_design | direct_unit_rate | preliminary
+Р111 | Управляющая программа для гидроабразивной резки | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р118 | Гидроабразивный раскрой AISI-304, 10 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р119 | Гидроабразивный раскрой AISI-304, 2 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р120 | Гидроабразивный раскрой AISI-304, 3 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р121 | Гидроабразивный раскрой AISI-304, 4 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р122 | Гидроабразивный раскрой AISI-304, 5 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р123 | Гидроабразивный раскрой AISI-304, 6 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р124 | Гидроабразивный раскрой AISI-304, 8 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р125 | Гидроабразивный раскрой AISI-304, до 2 мм, 3-й класс точности | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р126 | Раскрой Ст3 толщиной 30мм на гидроабразивном станке | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р16.С | Гидроабразив Ст3 20 мм • свой станок | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р16.А | Гранатовый абразив для собственного Ст3 20 мм | маш.-ч | procurement_materials | direct_unit_rate | preliminary
+Р16.П | Гидроабразив Ст3 20 мм • подряд | м реза | external_subcontract | external_quote | preliminary
+Р103.P01 | Сопровождение станковой работы • P01 | н·ч | product_manufacturing | operator_support | needs_review
+АБР.P01 | Гранатовый абразив сверх покрытия ставкой P01 | ₽ затрат | procurement_materials | direct_unit_rate | preliminary
+
+P02 · Лазерная резка листового металла · 14
+Р84 | Чертежи для лазерной резки листовой стали | м контура | product_design | direct_unit_rate | preliminary
+Р112 | Управляющая программа для лазерной резки | м контура | product_manufacturing | unique_program_prep | needs_review
+Р129 | Лазерный раскрой листовой стали, до 2 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р133 | Лазерный раскрой листовой стали, 2 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р134 | Лазерный раскрой листовой стали, 3 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р135 | Лазерный раскрой листовой стали, 4 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р136 | Лазерный раскрой листовой стали, 5 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р137 | Лазерный раскрой листовой стали, 6 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р138 | Лазерный раскрой листовой стали, 8 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р130 | Лазерный раскрой листовой стали, 10 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р131 | Лазерный раскрой листовой стали, 12 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р132 | Лазерный раскрой листовой стали, 16 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р191 | Лазерный раскрой листовой стали, 20 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р103.P02 | Сопровождение станковой работы • P02 | н·ч | product_manufacturing | operator_support | needs_review
+
+P03 · Лазерная резка профильного проката · 14
+Р86 | Чертежи для лазерной резки профильного металлопроката | м контура | product_design | direct_unit_rate | preliminary
+Р113 | Управляющая программа для лазерной резки профильного металлопроката | м контура | product_manufacturing | unique_program_prep | needs_review
+Р140.1 | Лазерный профиль • стенка <2 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.2 | Лазерный профиль • стенка 2 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.3 | Лазерный профиль • стенка 3 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.4 | Лазерный профиль • стенка 4 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.5 | Лазерный профиль • стенка 5 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.6 | Лазерный профиль • стенка 6 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.8 | Лазерный профиль • стенка 8 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.10 | Лазерный профиль • стенка 10 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.12 | Лазерный профиль • стенка 12 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.16 | Лазерный профиль • стенка 16 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р140.20 | Лазерный профиль • стенка 20 мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р103.P03 | Сопровождение станковой работы • P03 | н·ч | product_manufacturing | operator_support | needs_review
+
+P04 · Лазерная резка паронита · 4
+Р85 | Чертежи для лазерной резки паронита | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р115 | Управляющая программа для лазерной резки паронита | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р142 | Раскрой паронита на лазерном ЧПУ станке | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р103.P04 | Сопровождение станковой работы • P04 | н·ч | product_manufacturing | operator_support | needs_review
+
+P05 · Лазерная резка резины · 4
+Р87 | Чертежи для лазерной резки резины | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р116 | Управляющая программа для лазерной резки резины | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р145 | Раскрой резины на лазерном ЧПУ станке | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р103.P05 | Сопровождение станковой работы • P05 | н·ч | product_manufacturing | operator_support | needs_review
+
+P06 · Плазменная резка · 51
+Р88 | Чертежи для плазменной резки | м контура | product_design | direct_unit_rate | preliminary
+Р114 | Управляющая программа для плазменной резки | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р56 | Плазменная резка Ст3-1-2мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П56 | Подряд • плазма Ст3 2 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р65 | Плазменная резка Ст3-2,5-3мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П65 | Подряд • плазма Ст3 3 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р69 | Плазменная резка Ст3-4мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П69 | Подряд • плазма Ст3 4 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р71 | Плазменная резка Ст3-5мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П71 | Подряд • плазма Ст3 5 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р73 | Плазменная резка Ст3-6мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П73 | Подряд • плазма Ст3 6 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р75 | Плазменная резка Ст3-8мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П75 | Подряд • плазма Ст3 8 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р53 | Плазменная резка Ст3-10мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П53 | Подряд • плазма Ст3 10 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р55 | Плазменная резка Ст3-12мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П55 | Подряд • плазма Ст3 12 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р59 | Плазменная резка Ст3-14мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П59 | Подряд • плазма Ст3 14 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р61 | Плазменная резка Ст3-16мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П61 | Подряд • плазма Ст3 16 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р63 | Плазменная резка Ст3-18мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П63 | Подряд • плазма Ст3 18 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р67 | Плазменная резка Ст3-20мм | м реза | product_manufacturing | direct_unit_rate | preliminary
+П67 | Подряд • плазма Ст3 20 мм, рез | м реза | external_subcontract | external_quote | preliminary
+Р58 | Плазменная резка Ст3-1-2мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р66 | Плазменная резка Ст3-2,5-3мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р70 | Плазменная резка Ст3-4мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р72 | Плазменная резка Ст3-5мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р74 | Плазменная резка Ст3-6мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р76 | Плазменная резка Ст3-8мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р54 | Плазменная резка Ст3-10мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р57 | Плазменная резка Ст3-12мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р60 | Плазменная резка Ст3-14мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р62 | Плазменная резка Ст3-16мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р64 | Плазменная резка Ст3-18мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р68 | Плазменная резка Ст3-20мм (Врезка) | прожиг | product_manufacturing | direct_unit_rate | preliminary
+Р103.P06 | Сопровождение станковой работы • P06 | н·ч | product_manufacturing | operator_support | needs_review
+П58 | Подряд • пробивка плазмой Ст3 2 мм | прожиг | external_subcontract | external_quote | preliminary
+П66 | Подряд • пробивка плазмой Ст3 3 мм | прожиг | external_subcontract | external_quote | preliminary
+П70 | Подряд • пробивка плазмой Ст3 4 мм | прожиг | external_subcontract | external_quote | preliminary
+П72 | Подряд • пробивка плазмой Ст3 5 мм | прожиг | external_subcontract | external_quote | preliminary
+П74 | Подряд • пробивка плазмой Ст3 6 мм | прожиг | external_subcontract | external_quote | preliminary
+П76 | Подряд • пробивка плазмой Ст3 8 мм | прожиг | external_subcontract | external_quote | preliminary
+П54 | Подряд • пробивка плазмой Ст3 10 мм | прожиг | external_subcontract | external_quote | preliminary
+П57 | Подряд • пробивка плазмой Ст3 12 мм | прожиг | external_subcontract | external_quote | preliminary
+П60 | Подряд • пробивка плазмой Ст3 14 мм | прожиг | external_subcontract | external_quote | preliminary
+П62 | Подряд • пробивка плазмой Ст3 16 мм | прожиг | external_subcontract | external_quote | preliminary
+П64 | Подряд • пробивка плазмой Ст3 18 мм | прожиг | external_subcontract | external_quote | preliminary
+П68 | Подряд • пробивка плазмой Ст3 20 мм | прожиг | external_subcontract | external_quote | preliminary
+
+P07 · Фрезерный раскрой дерева и фанеры · 16
+Р89 | Чертежи для фрезерной резки на ЧПУ | м контура | product_design | direct_unit_rate | preliminary
+Р117 | Управляющая программа для фрезерной резки фанеры | м контура | product_manufacturing | direct_unit_rate | preliminary
+Р146.3 | Фанера 3 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.4 | Фанера 4 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.6 | Фанера 6 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.9 | Фанера 9 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.10 | Фанера 10 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.12 | Фанера 12 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.15 | Фанера 15 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.18 | Фанера 18 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.21 | Фанера 21 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.27 | Фанера 27 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р146.30 | Фанера 30 мм • фрезерный раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р147 | Раскрой фанеры на ЧПУ фрезерном станке (ч/ч) | маш.-ч | product_manufacturing | direct_unit_rate | preliminary
+Р143 | Раскрой погонажного деревянного изделия на ЧПУ фрезерном станке | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р103.P07 | Сопровождение станковой работы • P07 | н·ч | product_manufacturing | operator_support | needs_review
+
+P08 · Фрезерный раскрой пенополистирола · 3
+Р128.П | Изопинк • плоский раскрой | м реза | product_manufacturing | direct_unit_rate | preliminary
+Р128.3D | Изопинк • 3D-фрезеровка | м² | product_manufacturing | direct_unit_rate | preliminary
+Р103.P08 | Сопровождение станковой работы • P08 | н·ч | product_manufacturing | operator_support | needs_review
+
+P09 · Гибка на листогибе · 11
+Р82 | Чертежи для оператора листогиба с ЧПУ | гиб | product_design | direct_unit_rate | preliminary
+Р110 | Управляющая программа для гибки на листогибе с ЧПУ | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р15 | Гибка на ЧПУ листогибе стали до 3хмм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р10 | Гибка на ЧПУ листогибе стали 3мм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р11 | Гибка на ЧПУ листогибе стали 4мм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р12 | Гибка на ЧПУ листогибе стали 5мм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р13 | Гибка на ЧПУ листогибе стали 6мм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р14 | Гибка на ЧПУ листогибе стали 8мм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р9 | Гибка на ЧПУ листогибе стали 10мм | гиб | product_manufacturing | direct_unit_rate | preliminary
+Р192 | Гибка на ЧПУ листогибе | маш.-ч | product_manufacturing | direct_unit_rate | preliminary
+Р103.P09 | Сопровождение станковой работы • P09 | н·ч | product_manufacturing | operator_support | needs_review
+
+P10 · Вальцевание · 3
+Р81 | Чертежи для оператора вальцового станка с ЧПУ | н·ч | product_design | direct_unit_rate | preliminary
+ВАЛ.Ч | Вальцы ЧПУ • собственное оборудование | маш.-ч | product_manufacturing | direct_unit_rate | preliminary
+Р103.P10 | Сопровождение станковой работы • P10 | н·ч | product_manufacturing | operator_support | needs_review
+
+P11 · Оператор раскроя: назначить пост · 0
+
+P12 · Слесарные и сварочные работы · 5
+Р19 | Зачистка и шлифовка швов | кг | product_manufacturing | direct_unit_rate | preliminary
+Р95 | Производство (Слесарные и сварочные работы) металлоконструкций | кг | product_manufacturing | direct_unit_rate | preliminary
+Р96 | Производство (Слесарные и сварочные работы) металлоконструкций из аустенитной стали AISI-304 | кг | product_manufacturing | direct_unit_rate | preliminary
+Р163 | Устранение температурных деформаций после сварочных работ (Рихтование) | кг | product_manufacturing | direct_unit_rate | preliminary
+Р151 | Сборка металла | кг | product_manufacturing | direct_unit_rate | preliminary
+
+P13 · Обработка кромок металла · 3
+Р155 | Снятие кромок УШМ после лазерной резки под сварку | м | product_manufacturing | direct_unit_rate | preliminary
+Р157 | Снятие кромок УШМ после ленточной пилы под сварку | м | product_manufacturing | direct_unit_rate | preliminary
+Р156 | Снятие кромок УШМ после плазменной резки под сварку | м | product_manufacturing | direct_unit_rate | preliminary
+
+P14 · Дробеструйная обработка · 2
+Р18 | Дробеструйная обработка металлоконструкций стальной дробью колотой | м² | product_manufacturing | direct_unit_rate | preliminary
+Р100 | Производство дробеструйных работ (стеклянной дробью фракция 70-100 мкм) | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P15 · Пассивация нержавеющей стали · 1
+Р52 | Пассивация деталей из AISI-304 раствором лимонной кислоты | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P16 · Цинкование · 1
+Р190 | Цинкование ПРАНС | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P17 · Подготовка металла к покрытиям · 3
+Р79 | Подготовка металла к покрытию, обеспыливание и обезжиривание | м² | product_manufacturing | direct_unit_rate | preliminary
+Р80 | Подготовка металла к покрытию, фосфатирование поверхности | м² | product_manufacturing | direct_unit_rate | preliminary
+Р78 | Подготовка металлоконструкций к нанесению защитного покрытия, герметизация швов | кг | product_manufacturing | direct_unit_rate | preliminary
+
+P18 · Порошковая покраска · 1
+Р93 | Порошковая покраска | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P19 · Финишные покрытия металла · 1
+Р43 | Нанесение финишного покрытия на стальные конструкции | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P20 · Покрытия и герметизация дерева · 3
+Р3 | Антисептирование деталей пропиткой-антисептиком для дерева | м² | product_manufacturing | direct_unit_rate | preliminary
+Р25 | Изоляция торцов герметизирующей массой на водной основе | м | product_manufacturing | direct_unit_rate | preliminary
+Р42 | Нанесение финишного покрытия на деревянные изделия | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P21 · Эпоксидные покрытия · 1
+Р92 | Покрытие эпоксидным двухкомпонентным базовым составом | м² | product_manufacturing | direct_unit_rate | preliminary
+
+P22 · Циркулярный раскрой доски · 1
+Р127 | Раскрой доски на стационарной циркулярной пиле | рез | product_manufacturing | direct_unit_rate | preliminary
+
+P23 · Пильный раскрой металлопроката · 2
+Р144 | Раскрой профильного металлопроката на стационарной ленточной пиле • одиночный | рез | product_manufacturing | direct_unit_rate | preliminary
+Р144.П | Ленточная пила • пакет одинаковых профилей | проход | product_manufacturing | direct_unit_rate | preliminary
+
+P24 · Сверление и зенковка дерева · 3
+Р20 | Зенковка отверстий на доске | отверстие | product_manufacturing | direct_unit_rate | preliminary
+Р21 | Зенковка отверстий на фанере | отверстие | product_manufacturing | direct_unit_rate | preliminary
+Р152 | Сверление отверстий на стационарном сверлильном станке | отверстие | product_manufacturing | direct_unit_rate | preliminary
+
+P25 · Сверление металла · 1
+Р153 | Сверление отверстий стационарным сверлильным станком | отверстие | product_manufacturing | direct_unit_rate | preliminary
+
+P26 · Обработка поверхности и фасок дерева · 7
+Р5 | Брашировка поверхности фанеры | м² | product_manufacturing | direct_unit_rate | preliminary
+Р158 | Снятие фаски у фанеры | м | product_manufacturing | direct_unit_rate | preliminary
+Р185 | Фрезерование (снятие фаски) по длине ручным фрезеровочным станком | м | product_manufacturing | direct_unit_rate | preliminary
+Р186 | Фрезерование (снятие фаски) по торцу стационарным шлифовальным станком | торец | product_manufacturing | direct_unit_rate | preliminary
+Р187 | Шлифовка поверхности доски | м² | product_manufacturing | direct_unit_rate | preliminary
+Р188 | Шлифовка поверхности фанеры | м² | product_manufacturing | direct_unit_rate | preliminary
+Р48 | Обработка бревна, строгание, шлифовка, герметизация трещин и торцовка | м² | product_manufacturing | composite | preliminary
+
+P27 · Изготовление деревянных конструкций · 3
+Р150 | Сборка кондуктора | кондуктор | product_manufacturing | direct_unit_rate | preliminary
+Р99 | Производство деревянных конструкций (резка, сборка, шлифовка, фаска) | м² | product_manufacturing | composite | preliminary
+Р101 | Производство сборных деревянных конструкций (резка, сборка, шлифовка, оклейка, брашировка) | м² | product_manufacturing | composite | preliminary
+
+P28 · Общая сборка изделий · 2
+Р149 | Сборка деталей | чел·ч | inhouse_assembly_and_finishing | direct_unit_rate | preliminary
+Р24 | Изготовление светового короба | шт. | inhouse_assembly_and_finishing | composite | preliminary
+
+P29 · Упаковка · 1
+Р161 | Упаковка деталей | место | packaging | direct_unit_rate | preliminary
+
+P30 · Бетонное производство и опалубка · 13
+Р46 | Обработка бетонной формы после снятия опалубки | м² | product_manufacturing | direct_unit_rate | preliminary
+Р4 | Базировка армокаркасов в опалубку | кг | product_manufacturing | direct_unit_rate | preliminary
+Р47 | Обработка опалубочной формы перед заливкой | м² | product_manufacturing | direct_unit_rate | preliminary
+Р107 | Распалубка | м² | product_manufacturing | direct_unit_rate | preliminary
+Р22 | Изготовление армокаркасов | кг | product_manufacturing | direct_unit_rate | preliminary
+Р77 | Подготовка бетонной смеси | м³ | product_manufacturing | direct_unit_rate | preliminary
+Р98 | Производство бетонных работ, заливка бетонной смеси в изготовленную опалубку | м³ | product_manufacturing | direct_unit_rate | preliminary
+Р154 | Складирование для набора прочности | изделие | product_manufacturing | direct_unit_rate | preliminary
+Р177 | Устройство петель | петля | product_manufacturing | direct_unit_rate | preliminary
+Р23 | Изготовление бетонных слэбов с индивидуальной опалубкой из пенополистирола под эпоксидным покрытием | м³ | product_manufacturing | composite | preliminary
+Р91 | Покрытие фанеры эмульсией и гидрофобизирование поверхности бетона | м² | product_manufacturing | composite | preliminary
+Р91.Ф | Эмульсия на фанере | м² | product_manufacturing | composite | preliminary
+Р91.Б | Гидрофобизация бетона | м² | product_manufacturing | composite | preliminary
+
+P31 · Монтаж изделий и ограждений · 81
+Р34 | Монтаж (ч/ч) | чел·ч | site_installation | direct_unit_rate | preliminary
+Р35 | Монтаж изделия | чел·ч | site_installation | direct_unit_rate | preliminary
+Р49 | Общий монтаж • процентная оценка | ₽ базы | site_installation | direct_unit_rate | inactive
+М01 | Разгрузка одного места | место | site_installation | crew_cycle | preliminary
+М02 | Организация зоны хранения | зона | site_installation | crew_cycle | preliminary
+М03 | Перемещение по объекту | рейс | site_installation | crew_cycle | preliminary
+М04 | Мобилизация бригады и инструмента | выезд | site_installation | crew_cycle | preliminary
+М05 | Сборка плоского шаблона | м | site_installation | crew_cycle | preliminary
+М06 | Сложный объёмный шаблон | чел·ч | site_installation | crew_cycle | preliminary
+М07 | Снятие временных фиксаторов | компл. | site_installation | crew_cycle | preliminary
+М08 | Подрезка стального профиля | рез | site_installation | crew_cycle | preliminary
+М09 | Торцевание доски | торец | site_installation | crew_cycle | preliminary
+М10 | Подрезка метрической шпильки | рез | site_installation | crew_cycle | preliminary
+М11 | Подрезка алюминиевого профиля | рез | site_installation | crew_cycle | preliminary
+М12 | Подрезка композитного или листового элемента | м реза | site_installation | crew_cycle | preliminary
+М13 | Подгонка узла по месту | узел | site_installation | crew_cycle | preliminary
+М14 | Снятие заусенца и защита среза | торец | site_installation | crew_cycle | preliminary
+М15 | Позиционирование элемента до 45 кг | элемент | site_installation | crew_cycle | preliminary
+М16 | Позиционирование элемента свыше 45 кг | элемент | site_installation | crew_cycle | preliminary
+М17 | Позиционирование с применением техники | подъём | site_installation | crew_cycle | preliminary
+М19 | Сборка резьбового соединения | соед. | site_installation | crew_cycle | preliminary
+М20 | Смазка резьбы | соед. | site_installation | crew_cycle | preliminary
+М21 | Окончательная обтяжка | соед. | site_installation | crew_cycle | preliminary
+М22 | Бурение отверстия 80 мм | отв. | site_installation | crew_cycle | preliminary
+М23 | Очистка отверстия и установка на химанкер | пруток | site_installation | crew_cycle | preliminary
+М24 | Подача и выставление листа | лист | site_installation | crew_cycle | preliminary
+М25А | Завинчивание шурупа • нержавеющий | шуруп | site_installation | crew_cycle | preliminary
+М25Б | Завинчивание шурупа • чёрный | шуруп | site_installation | crew_cycle | preliminary
+М26 | Кровельный саморез с шайбой | шуруп | site_installation | crew_cycle | preliminary
+М27 | Сантехнический шуруп | шуруп | site_installation | crew_cycle | preliminary
+М28 | Монтаж шурупа с дюбелем | компл. | site_installation | crew_cycle | preliminary
+М29 | Установка вытяжной заклёпки | заклёпка | site_installation | crew_cycle | preliminary
+М30 | Герметизация стыка | м | site_installation | crew_cycle | preliminary
+М31 | Сбор и уборка зоны | зона | site_installation | crew_cycle | preliminary
+М32 | Монтаж тросовой сетки | м² | site_installation | crew_cycle | preliminary
+М33 | Выставление досок настила | м² | site_installation | crew_cycle | preliminary
+М34 | Монтаж сложной индивидуальной опалубки | чел·ч | site_installation | crew_cycle | preliminary
+М35 | Выставление и выверка лаг | м лаги | site_installation | crew_cycle | preliminary
+М36 | Вальцовка поручня по месту | м | site_installation | crew_cycle | preliminary
+М37 | Шлифование монтажного шва | шов | site_installation | crew_cycle | preliminary
+М38 | Локальная пассивация | м | site_installation | crew_cycle | preliminary
+М39 | Финишная полировка по месту | м | site_installation | crew_cycle | preliminary
+М40 | Вварка заглушки Ø38 | шт. | site_installation | crew_cycle | preliminary
+М41 | Запасовка отдельного троса | м | site_installation | crew_cycle | preliminary
+М42 | Контроль геометрии металлорамы | рама | site_installation | crew_cycle | preliminary
+М43 | Сварка прутка Ø12 к трубе | узел | site_installation | crew_cycle | preliminary
+М44 | Сварка прутка Ø18 к трубе | узел | site_installation | crew_cycle | preliminary
+М45 | Кольцевой стык трубы Ø38 | стык | site_installation | crew_cycle | preliminary
+М46 | Снятие заусенца с заглушки | шт. | site_installation | crew_cycle | preliminary
+Т01 | Труба Ø38×3 мм AISI 304, полированная | м | procurement_materials | direct_unit_rate | preliminary
+Т02 | Пруток Ø12 AISI 304 | м | procurement_materials | direct_unit_rate | preliminary
+Т03 | Пруток Ø18 AISI 304 | м | procurement_materials | direct_unit_rate | preliminary
+Т04 | Трос периметральный нержавеющий | м | procurement_materials | direct_unit_rate | preliminary
+Т05 | Состав анкера | мл | procurement_materials | direct_unit_rate | preliminary
+Т06 | Лист AISI 304, 3 мм | м² | procurement_materials | direct_unit_rate | preliminary
+Т07 | Саморез нержавеющий A2 5×45 | шт. | procurement_materials | direct_unit_rate | preliminary
+Т08 | Саморез чёрный СГД 3,5×25 | шт. | procurement_materials | direct_unit_rate | preliminary
+Т09 | Саморез кровельный 5,5×25 | шт. | procurement_materials | direct_unit_rate | preliminary
+Т10 | Шуруп сантехнический с шайбой | шт. | procurement_materials | direct_unit_rate | preliminary
+Т11 | Шуруп и дюбель | компл. | procurement_materials | direct_unit_rate | preliminary
+Т12 | Заклёпка вытяжная | шт. | procurement_materials | direct_unit_rate | preliminary
+Т13 | Герметик U-SEAL 290 мл | мл | procurement_materials | direct_unit_rate | preliminary
+Т14 | Сменный носик | шт. | procurement_materials | direct_unit_rate | preliminary
+Т15 | Шпатель расходный | шт. | procurement_materials | direct_unit_rate | preliminary
+Т16 | Обезжириватель | мл | procurement_materials | direct_unit_rate | preliminary
+Т17 | Ветошь | кг | procurement_materials | direct_unit_rate | preliminary
+Т18 | Инструмент монтажный • амортизация | инстр.-ч | procurement_materials | direct_unit_rate | preliminary
+Т19 | Манипулятор с экипажем | маш.-ч | procurement_materials | direct_unit_rate | preliminary
+Т20 | Подача техники | выезд | procurement_materials | direct_unit_rate | preliminary
+Т21 | Проектные материалы и комплектующие | ₽ закупки | procurement_materials | direct_unit_rate | preliminary
+Т22 | Дополнительные подрядные и транспортные услуги | ₽ закупки | external_subcontract | external_quote | preliminary
+Т23 | Эмульсия для опалубки • материал | м² | procurement_materials | direct_unit_rate | preliminary
+Т24 | Гидрофобизатор для бетона | м² | procurement_materials | direct_unit_rate | preliminary
+Т25 | Промывка и расходники сварки на выезде | ₽ закупки | procurement_materials | direct_unit_rate | preliminary
+Р36 | Монтаж металлического ограждения | м | site_installation | composite | preliminary
+Р38 | Монтаж ограждения из прутьев | м² | site_installation | composite | preliminary
+Р39 | Монтаж ограждения из трубы | м² | site_installation | composite | preliminary
+Р40 | Монтаж реечного ограждения | м² | site_installation | composite | preliminary
+Р41 | Монтаж сетчатого ограждения из сетки ПВ | м² | site_installation | composite | preliminary
+ОГР | Ограждение с тросовой сеткой • по раскладке | компл. | site_installation | direct_unit_rate | preliminary
+НАСТ | Настил • монтаж по проектным объёмам | компл. | site_installation | direct_unit_rate | preliminary
+
+P35 · Бетонные работы на площадке · 0
+
+P38 · Геодезия и разметка · 0
+
+P39 · Электромонтаж · 1
+Р189 | Электромонтажные работы | чел·ч | construction | direct_unit_rate | preliminary
+
+P40 · Конструкторская подготовка · 2
+Р94 | Проектирование МАФа | н·ч | product_design | direct_unit_rate | preliminary
+Р108 | Разработка и выдача конструкторской документации на изделие | н·ч | product_design | direct_unit_rate | preliminary
+
+P41 · Гравировка · 2
+Р17 | Гравировка | см² | product_manufacturing | direct_unit_rate | preliminary
+Р103.P41 | Сопровождение станковой работы • P41 | н·ч | product_manufacturing | operator_support | needs_review
+
+P42 · Общие производственные часы · 1
+Р97 | Производство (ч/ч) | чел·ч | product_manufacturing | direct_unit_rate | preliminary
+
+P32 · Камень, брусчатка и бордюры · 0
+
+P33 · Земляные работы и основания · 0
+
+P34 · Асфальтирование · 0
+
+P36 · Гидроизоляция · 0
+
+P37 · Резиновое покрытие · 0
+
+P43 · Форматный раскрой листовых материалов · 8
+ФРС.1 | Раскрой фанеры на форматнике • 3–6 мм | м пропила | product_manufacturing | direct_unit_rate | preliminary
+ФРС.2 | Раскрой фанеры на форматнике • свыше 6 до 18 мм | м пропила | product_manufacturing | direct_unit_rate | preliminary
+ФРС.3 | Раскрой фанеры на форматнике • свыше 18 до 30 мм | м пропила | product_manufacturing | direct_unit_rate | preliminary
+ФРС.ПЗ | Форматник • наладка и подача листов, станок | маш.-ч | product_manufacturing | direct_unit_rate | preliminary
+ФРС.ОП | Сопровождение форматного раскроя • станочник | н·ч | product_manufacturing | direct_unit_rate | preliminary
+ФРС.ПОМ | Форматник • помощь при подаче тяжёлых листов | н·ч | product_manufacturing | direct_unit_rate | preliminary
+ФРС.КАРТА | Форматник • разработка карты раскроя | н·ч | product_manufacturing | direct_unit_rate | preliminary
+ФРС.КАРТА-ЗАКАЗА | Форматный раскрой по карте | карта | product_manufacturing | panel_saw | preliminary
+
+P44 · Торцевание доски · 1
+ДР.ТОРЦ | Торцевание доски | торец | product_manufacturing | crew_cycle | preliminary
+
+ПОЛНЫЙ СПИСОК ИСХОДНЫХ РАБОТ И СОПОСТАВЛЕНИЕ
+Перечень_работ:3 | Антисептирование деталей пропиткой-антисептиком для дерева | м2 | has_variants | Р3
+Перечень_работ:4 | Базировка армокаркасов в опалубку | н/ч | has_variants | Р4
+Перечень_работ:5 | Брашировка поверхности фанеры | н/ч | has_variants | Р5
+Перечень_работ:6 | Вальцовка листового металла | ??? | no_direct_mapping | 
+Перечень_работ:7 | Вальцовка металлопроката | ??? | no_direct_mapping | 
+Перечень_работ:8 | Выборка и вывоз грунта | м3 | no_direct_mapping | 
+Перечень_работ:9 | Гибка на ЧПУ листогибе стали 10мм | гиб | has_variants | Р9
+Перечень_работ:10 | Гибка на ЧПУ листогибе стали 3мм | гиб | has_variants | Р10
+Перечень_работ:11 | Гибка на ЧПУ листогибе стали 4мм | гиб | has_variants | Р11
+Перечень_работ:12 | Гибка на ЧПУ листогибе стали 5мм | гиб | has_variants | Р12
+Перечень_работ:13 | Гибка на ЧПУ листогибе стали 6мм | гиб | has_variants | Р13
+Перечень_работ:14 | Гибка на ЧПУ листогибе стали 8мм | гиб | has_variants | Р14
+Перечень_работ:15 | Гибка на ЧПУ листогибе стали до 3хмм | гиб | has_variants | Р15
+Перечень_работ:16 | Гидроабразивная резка Ст3-20мм | м.п. | has_variants | Р16.С, Р16.А, Р16.П
+Перечень_работ:17 | Гравировка | см2 | has_variants | Р17
+Перечень_работ:18 | Дробеструйная обработка металлоконструкций стальной дробью колотой | н/ч | has_variants | Р18
+Перечень_работ:19 | Зачистка и шлифовка швов | н/ч | has_variants | Р19
+Перечень_работ:20 | Зенковка отверстий на доске | н/ч | has_variants | Р20
+Перечень_работ:21 | Зенковка отверстий на фанере | н/ч | has_variants | Р21
+Перечень_работ:22 | Изготовление армокаркасов | н/ч | has_variants | Р22
+Перечень_работ:23 | Изготовление бетонных слэбов с производством, покрытой эпоксидными смолами, индивидуальной фрезерованной опалубки из пенополистирола | м3 | has_variants | Р23
+Перечень_работ:24 | Изготовление светового короба | шт. | has_variants | Р24
+Перечень_работ:25 | Изоляция торцов герметизирующей массой на водной основе | н/ч | has_variants | Р25
+Перечень_работ:26 | Лазер вход 10мм (Азия.Трак) | шт. | no_direct_mapping | 
+Перечень_работ:27 | Лазер вход 16мм (Азия.Трак) | шт. | no_direct_mapping | 
+Перечень_работ:28 | Лазер вход 5мм (Азия.Трак) | шт. | no_direct_mapping | 
+Перечень_работ:29 | Лазер вход 8мм (Азия.Трак) | шт. | no_direct_mapping | 
+Перечень_работ:30 | Лазер рез 10мм (Азия.Трак) | м.п. | no_direct_mapping | 
+Перечень_работ:31 | Лазер рез 16мм (Азия.Трак) | м.п. | no_direct_mapping | 
+Перечень_работ:32 | Лазер рез 5мм (Азия.Трак) | м.п. | no_direct_mapping | 
+Перечень_работ:33 | Лазер рез 8мм (Азия.Трак) | м.п. | no_direct_mapping | 
+Перечень_работ:34 | Монтаж (ч/ч) | н/ч | has_variants | Р34
+Перечень_работ:35 | Монтаж изделия | н/ч | has_variants | Р35
+Перечень_работ:36 | Монтаж металлического ограждения | м.п. | has_variants | Р36, ОГР
+Перечень_работ:37 | Монтаж настила (бетонирование основания, монтаж металлорам, монтаж лаг, монтаж палубной доски) | м2 | explicitly_excluded |  | Основание в строительной смете, детальные позиции монтажа — карточка «Настил».
+Перечень_работ:38 | Монтаж ограждения из прутьев | м2 | has_variants | Р38
+Перечень_работ:39 | Монтаж ограждения из трубы | м2 | has_variants | Р39
+Перечень_работ:40 | Монтаж реечного ограждения | м2 | has_variants | Р40
+Перечень_работ:41 | Монтаж сетчатого ограждения из сетки ПВ | м2 | has_variants | Р41
+Перечень_работ:42 | Нанесение финишного покрытия на деревянные изделия | м2 | has_variants | Р42
+Перечень_работ:43 | Нанесение финишного покрытия на стальные конструкции | м2 | has_variants | Р43
+Перечень_работ:44 | Нарезка изделий на станках с ЧПУ (фрезеровка, плоттер) | м.п. | explicitly_excluded |  | Комплексная строка выведена. Раскрой по действующим материалам и толщине.
+Перечень_работ:45 | Нарезка на станках с ЧПУ (плазморез) | м.п. | explicitly_excluded |  | Комплексная строка выведена. Раскрой по действующим материалам и толщине.
+Перечень_работ:46 | Обработка бетонной формы после снятия опалубки | н/ч | has_variants | Р46
+Перечень_работ:47 | Обработка опалубочной формы перед заливкой | н/ч | has_variants | Р47
+Перечень_работ:48 | Обработка поверхности бревна (Строгание, Шлифовка, Заделка трещин - с использованием однокомпонентного полиуретанового герметика, Торцовка) | н/ч | has_variants | Р48
+Перечень_работ:49 | Общий монтаж | % | has_variants | Р49
+Перечень_работ:50 | Отсыпка галькой | м3 | no_direct_mapping | 
+Перечень_работ:51 | Отсыпка песка | м3 | no_direct_mapping | 
+Перечень_работ:52 | Пассивация деталей (Восстановление антикоррозионных свойств нержавеющей стали концентрированными кислотами) из аустенитной стали AISI-304 смесью Лимонной кислоты с водой, в соотношении 1/15 при температуре раствора 30 градусов продолжительностью 20 минут | н/ч | has_variants | Р52
+Перечень_работ:53 | Плазменная резка Ст3-10мм | м.п. | has_variants | Р53, П53
+Перечень_работ:54 | Плазменная резка Ст3-10мм (Врезка) | м.п. | has_variants | Р54, П54
+Перечень_работ:55 | Плазменная резка Ст3-12мм | м.п. | has_variants | Р55, П55
+Перечень_работ:56 | Плазменная резка Ст3-1-2мм | м.п. | has_variants | Р56, П56
+Перечень_работ:57 | Плазменная резка Ст3-12мм (Врезка) | м.п. | has_variants | Р57, П57
+Перечень_работ:58 | Плазменная резка Ст3-1-2мм (Врезка) | м.п. | has_variants | Р58, П58
+Перечень_работ:59 | Плазменная резка Ст3-14мм | м.п. | has_variants | Р59, П59
+Перечень_работ:60 | Плазменная резка Ст3-14мм (Врезка) | м.п. | has_variants | Р60, П60
+Перечень_работ:61 | Плазменная резка Ст3-16мм | м.п. | has_variants | Р61, П61
+Перечень_работ:62 | Плазменная резка Ст3-16мм (Врезка) | м.п. | has_variants | Р62, П62
+Перечень_работ:63 | Плазменная резка Ст3-18мм | м.п. | has_variants | Р63, П63
+Перечень_работ:64 | Плазменная резка Ст3-18мм (Врезка) | м.п. | has_variants | Р64, П64
+Перечень_работ:65 | Плазменная резка Ст3-2,5-3мм | м.п. | has_variants | Р65, П65
+Перечень_работ:66 | Плазменная резка Ст3-2,5-3мм (Врезка) | м.п. | has_variants | Р66, П66
+Перечень_работ:67 | Плазменная резка Ст3-20мм | м.п. | has_variants | Р67, П67
+Перечень_работ:68 | Плазменная резка Ст3-20мм (Врезка) | м.п. | has_variants | Р68, П68
+Перечень_работ:69 | Плазменная резка Ст3-4мм | м.п. | has_variants | Р69, П69
+Перечень_работ:70 | Плазменная резка Ст3-4мм (Врезка) | м.п. | has_variants | Р70, П70
+Перечень_работ:71 | Плазменная резка Ст3-5мм | м.п. | has_variants | Р71, П71
+Перечень_работ:72 | Плазменная резка Ст3-5мм (Врезка) | м.п. | has_variants | Р72, П72
+Перечень_работ:73 | Плазменная резка Ст3-6мм | м.п. | has_variants | Р73, П73
+Перечень_работ:74 | Плазменная резка Ст3-6мм (Врезка) | м.п. | has_variants | Р74, П74
+Перечень_работ:75 | Плазменная резка Ст3-8мм | м.п. | has_variants | Р75, П75
+Перечень_работ:76 | Плазменная резка Ст3-8мм (Врезка) | м.п. | has_variants | Р76, П76
+Перечень_работ:77 | Подготовка бетонной смеси | н/ч | has_variants | Р77
+Перечень_работ:78 | Подготовка металлоконструкций к нанесению защитного покрытия, герметизация швов | н/ч | has_variants | Р78
+Перечень_работ:79 | Подготовка металлоконструкций к нанесению защитного покрытия, обеспыливание воздухом под давлением, обезжиривание органическими растворителями | н/ч | has_variants | Р79
+Перечень_работ:80 | Подготовка металлоконструкций к нанесению защитного покрытия, фосфатирование поверхности фосфатами (антикоррозийная обработка) 15% раствором ортофосфорной кислоты с водой | н/ч | has_variants | Р80
+Перечень_работ:81 | Подготовка производственной документации (чертежей для оператора станка) для вальцевания деталей на ЧПУ вальцовом станке | н/ч | has_variants | Р81
+Перечень_работ:82 | Подготовка производственной документации (чертежей для оператора станка) для гибки деталей на ЧПУ листогибе | н/ч | has_variants | Р82
+Перечень_работ:83 | Подготовка чертежей для резки на гидроабразивном ЧПУ станке | н/ч | has_variants | Р83
+Перечень_работ:84 | Подготовка чертежей для резки на лазерном ЧПУ станке листовой стали | н/ч | has_variants | Р84
+Перечень_работ:85 | Подготовка чертежей для резки на лазерном ЧПУ станке паронита | н/ч | has_variants | Р85
+Перечень_работ:86 | Подготовка чертежей для резки на лазерном ЧПУ станке профильного металлопроката | н/ч | has_variants | Р86
+Перечень_работ:87 | Подготовка чертежей для резки на лазерном ЧПУ станке резины | н/ч | has_variants | Р87
+Перечень_работ:88 | Подготовка чертежей для резки на плазменном ЧПУ станке | н/ч | has_variants | Р88
+Перечень_работ:89 | Подготовка чертежей для резки на фрезерном ЧПУ станке | н/ч | has_variants | Р89
+Перечень_работ:90 | Подрезка брусчатки (тротуарной плитки) | шт. | no_direct_mapping | 
+Перечень_работ:91 | Покрытие фанеры эмульсией и гидрофобизирование поверхности бетона | м2 | has_variants | Р91, Р91.Ф, Р91.Б
+Перечень_работ:92 | Покрытие эпоксидным двухкомпонентным базовым составом | н/ч | has_variants | Р92
+Перечень_работ:93 | Порошковая покраска | м2 | has_variants | Р93
+Перечень_работ:94 | Проектирование МАФа | ч/ч | has_variants | Р94
+Перечень_работ:95 | Производство (Слесарные и сварочные работы) металлоконструкций | н/ч | has_variants | Р95
+Перечень_работ:96 | Производство (Слесарные и сварочные работы) металлоконструкций из аустенитной стали AISI-304 | н/ч | has_variants | Р96
+Перечень_работ:97 | Производство (ч/ч) | ч/ч | has_variants | Р97
+Перечень_работ:98 | Производство бетонных работ, заливка бетонной смеси в изготовленную опалубку | н/ч | has_variants | Р98
+Перечень_работ:99 | Производство деревянных конструкций (резка, сборка, шлифовка, фаска) | м2 | has_variants | Р99
+Перечень_работ:100 | Производство дробеструйных работ (стеклянной дробью фракция 70-100 мкм) | н/ч | has_variants | Р100
+Перечень_работ:101 | Производство сборных деревянных конструкций (резка, сборка, шлифовка, оклейка, брашировка) | м2 | has_variants | Р101
+Перечень_работ:102 | Проливка основания битумом | м2 | no_direct_mapping | 
+Перечень_работ:103 | Работа ЧПУ оператора при раскрое листового металла | н/ч | has_variants | Р103.P01, Р103.P02, Р103.P03, Р103.P04, Р103.P05, Р103.P06, Р103.P07, Р103.P08, Р103.P09, Р103.P10, Р103.P41
+Перечень_работ:104 | Разбивка и геодезия по площади (работа с тахеометром на строительной площадке, для позиционирования изделий) | м2 | explicitly_excluded |  | Геодезия и подготовка площадки относятся к стройке.
+Перечень_работ:105 | Разбивка и геодезия по точкам (работа с тахеометром на строительной площадке, для позиционирования изделий) | точка | explicitly_excluded |  | Геодезия и подготовка площадки относятся к стройке.
+Перечень_работ:106 | Разметка на местности, подготовка площадки к монтажу | н/ч | explicitly_excluded |  | Геодезия и подготовка площадки относятся к стройке.
+Перечень_работ:107 | Разопалбука | н/ч | has_variants | Р107
+Перечень_работ:108 | Разработка и выдача конструкторской документации на изделие | н/ч | has_variants | Р108
+Перечень_работ:109 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для вальцевания деталей на ЧПУ вальцовом станке | н/ч | no_direct_mapping | 
+Перечень_работ:110 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для гибки деталей на ЧПУ листогибе | н/ч | has_variants | Р110
+Перечень_работ:111 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки на гидроабразивном ЧПУ станке | н/ч | has_variants | Р111
+Перечень_работ:112 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки на лазерном ЧПУ станке | н/ч | has_variants | Р112
+Перечень_работ:113 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки на лазерном ЧПУ станке профильного металлопроката | н/ч | has_variants | Р113
+Перечень_работ:114 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки на плазменном ЧПУ станке | н/ч | has_variants | Р114
+Перечень_работ:115 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки паронита на лазерном ЧПУ станке | н/ч | has_variants | Р115
+Перечень_работ:116 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки резины на лазерном ЧПУ станке | н/ч | has_variants | Р116
+Перечень_работ:117 | Разработка управляющей программы (программирование последовательности команд для работы ЧПУ станка) для резки фанеры на фрезерном ЧПУ станке | н/ч | has_variants | Р117
+Перечень_работ:118 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 10мм на гидроабразивном станке | м.п. | has_variants | Р118
+Перечень_работ:119 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 2мм на гидроабразивном станке | м.п. | has_variants | Р119
+Перечень_работ:120 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 3мм на гидроабразивном станке | м.п. | has_variants | Р120
+Перечень_работ:121 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 4мм на гидроабразивном станке | м.п. | has_variants | Р121
+Перечень_работ:122 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 5мм на гидроабразивном станке | м.п. | has_variants | Р122
+Перечень_работ:123 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 6мм на гидроабразивном станке | м.п. | has_variants | Р123
+Перечень_работ:124 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 8мм на гидроабразивном станке | м.п. | has_variants | Р124
+Перечень_работ:125 | Раскрой 3го класса точности аустенитной стали AISI-304 толщиной до 2мм на гидроабразивном станке | м.п. | has_variants | Р125
+Перечень_работ:126 | Раскрой Ст3 толщиной 30мм на гидроабразивном станке | м.п. | has_variants | Р126
+Перечень_работ:127 | Раскрой доски на стационарной циркулярной пиле | н/ч | has_variants | Р127
+Перечень_работ:128 | Раскрой изопинка на ЧПУ фрезерном станке | н/ч | has_variants | Р128.П, Р128.3D
+Перечень_работ:129 | Раскрой листовой стали толщиной  до 2х мм на лазерном ЧПУ станке | м.п. | has_variants | Р129
+Перечень_работ:130 | Раскрой листовой стали толщиной 10мм на лазерном ЧПУ станке | м.п. | has_variants | Р130
+Перечень_работ:131 | Раскрой листовой стали толщиной 12мм на лазерном ЧПУ станке | м.п. | has_variants | Р131
+Перечень_работ:132 | Раскрой листовой стали толщиной 16мм на лазерном ЧПУ станке | м.п. | has_variants | Р132
+Перечень_работ:133 | Раскрой листовой стали толщиной 2мм на лазерном ЧПУ станке | м.п. | has_variants | Р133
+Перечень_работ:134 | Раскрой листовой стали толщиной 3мм на лазерном ЧПУ станке | м.п. | has_variants | Р134
+Перечень_работ:135 | Раскрой листовой стали толщиной 4мм на лазерном ЧПУ станке | м.п. | has_variants | Р135
+Перечень_работ:136 | Раскрой листовой стали толщиной 5мм на лазерном ЧПУ станке | м.п. | has_variants | Р136
+Перечень_работ:137 | Раскрой листовой стали толщиной 6мм на лазерном ЧПУ станке | м.п. | has_variants | Р137
+Перечень_работ:138 | Раскрой листовой стали толщиной 8мм на лазерном ЧПУ станке | м.п. | has_variants | Р138
+Перечень_работ:139 | Раскрой металла | кг | explicitly_excluded |  | Применять ленточную пилу №144.
+Перечень_работ:140 | Раскрой металлопроката на ЧПУ лазерном станке | м.п. | has_variants | Р140.1, Р140.2, Р140.3, Р140.4, Р140.5, Р140.6, Р140.8, Р140.10, Р140.12, Р140.16, Р140.20
+Перечень_работ:141 | Раскрой металлопроката на ЧПУ плазменном станке | н/ч | explicitly_excluded |  | Комплексная строка выведена. Раскрой по действующим материалам и толщине.
+Перечень_работ:142 | Раскрой паронита на лазерном ЧПУ станке | м.п. | has_variants | Р142
+Перечень_работ:143 | Раскрой погонажного деревянного изделия на ЧПУ фрезерном станке | н/ч | has_variants | Р143
+Перечень_работ:144 | Раскрой профильного металлопроката на стационарной ленточной пиле | н/ч | has_variants | Р144, Р144.П
+Перечень_работ:145 | Раскрой резины на лазерном ЧПУ станке | м.п. | has_variants | Р145
+Перечень_работ:146 | Раскрой фанеры на ЧПУ фрезерном станке | м.п. | has_variants | Р146.3, Р146.4, Р146.6, Р146.9, Р146.10, Р146.12, Р146.15, Р146.18, Р146.21, Р146.27, Р146.30
+Перечень_работ:147 | Раскрой фанеры на ЧПУ фрезерном станке (ч/ч) | н/ч | has_variants | Р147
+Перечень_работ:148 | Ручная шлифовка кромки | м.п. | no_direct_mapping | 
+Перечень_работ:149 | Сборка деталей | н/ч | has_variants | Р149
+Перечень_работ:150 | Сборка кондуктора | н/ч | has_variants | Р150
+Перечень_работ:151 | Сборка металла | кг | has_variants | Р151
+Перечень_работ:152 | Сверление отверстий на стационарном сверлильном станке | н/ч | has_variants | Р152
+Перечень_работ:153 | Сверление отверстий стационарным сверлильным станком | н/ч | has_variants | Р153
+Перечень_работ:154 | Складирование для набора прочности | н/ч | has_variants | Р154
+Перечень_работ:155 | Снятие кромок после лазерной резки угловой шлифовальной машиной для подготовки к производству сварных работ | н/ч | has_variants | Р155
+Перечень_работ:156 | Снятие кромок после плазменной резки угловой шлифовальной машиной для подготовки к производству сварных работ | н/ч | has_variants | Р156
+Перечень_работ:157 | Снятие кромок после резки на ленточной пиле угловой шлифовальной машиной для подготовки к производству сварных работ | н/ч | has_variants | Р157
+Перечень_работ:158 | Снятие фаски у фанеры | н/ч | has_variants | Р158
+Перечень_работ:159 | Укладка брусчатки (тротуарной плитки) | м2 | no_direct_mapping | 
+Перечень_работ:160 | Укладка геотекстиля | м2 | no_direct_mapping | 
+Перечень_работ:161 | Упаковка деталей | н/ч | has_variants | Р161
+Перечень_работ:162 | Установка бордюр | м.п. | no_direct_mapping | 
+Перечень_работ:163 | Устранение температурных деформаций после сварочных работ (Рихтование) | н/ч | has_variants | Р163
+Перечень_работ:164 | Устройство асфальтобетонного покрытия | м2 | no_direct_mapping | 
+Перечень_работ:165 | Устройство бетонной подготовки (монтаж опалубки, бетонирование) | м3 | no_direct_mapping | 
+Перечень_работ:166 | Устройство гидроизоляционного слоя (обмазочная) | м2 | no_direct_mapping | 
+Перечень_работ:167 | Устройство ж/б лестницы по грунту (укладка пленки, монтаж опалубки, армирование, бетонирование, шлифовка поверхности ступеней) | м3 | no_direct_mapping | 
+Перечень_работ:168 | Устройство ж/б покрытия толщ. ___ мм (монтаж опалубки, укладка пленки, армирование, бетонирование, затирка роторными машинами, нарезка температурных и ложных швов, герметизация швов, снятие фаски) | м2 | no_direct_mapping | 
+Перечень_работ:169 | Устройство ж/б покрытия толщ. 100 мм (монтаж опалубки, укладка пленки, армирование, бетонирование) | м2 | no_direct_mapping | 
+Перечень_работ:170 | Устройство ж/б покрытия толщ. 100 мм (монтаж опалубки, укладка пленки, армирование, бетонирование, затирка роторными машинами, нарезка температурных и ложных швов, герметизация швов, снятие фаски) | м2 | no_direct_mapping | 
+Перечень_работ:171 | Устройство ж/б покрытия толщ. 150 мм (монтаж опалубки, укладка пленки, армирование, бетонирование) | м2 | no_direct_mapping | 
+Перечень_работ:172 | Устройство ж/б покрытия толщ. 150 мм (монтаж опалубки, укладка пленки, армирование, бетонирование, затирка роторными машинами, нарезка температурных и ложных швов, герметизация швов, снятие фаски) | м2 | no_direct_mapping | 
+Перечень_работ:173 | Устройство ж/б покрытия толщ. 200 мм (монтаж опалубки, укладка пленки, армирование, бетонирование) | м2 | no_direct_mapping | 
+Перечень_работ:174 | Устройство ж/б покрытия толщ. 200 мм (монтаж опалубки, укладка пленки, армирование, бетонирование, затирка роторными машинами, нарезка температурных и ложных швов, герметизация швов, снятие фаски) | м2 | no_direct_mapping | 
+Перечень_работ:175 | Устройство криволинейных клумб и парапетов (укладка пленки, монтаж опалубки, армирование, бетонирование, затирка роторными машинами, нарезка температурных и ложных швов, герметизация швов) | м3 | explicitly_excluded |  | Индивидуальная опалубка включается своими производственными процессами. Работы площадки относятся к стройке.
+Перечень_работ:176 | Устройство песчаного покрытия | м2 | no_direct_mapping | 
+Перечень_работ:177 | Устройство петель | н/ч | has_variants | Р177
+Перечень_работ:178 | Устройство плодородного слоя | м2 | no_direct_mapping | 
+Перечень_работ:179 | Устройство покрытия из гальки | м2 | no_direct_mapping | 
+Перечень_работ:180 | Устройство резинового покрытия толщиной 3см | м2 | no_direct_mapping | 
+Перечень_работ:181 | Устройство скального основания | м2 | no_direct_mapping | 
+Перечень_работ:182 | Устройство фигурного холма (бетонные работы, с учетом материала) | м3 | no_direct_mapping | 
+Перечень_работ:183 | Устройство цементно-песчаного слоя | м2 | no_direct_mapping | 
+Перечень_работ:184 | Устройство щебеночного основания | м2 | no_direct_mapping | 
+Перечень_работ:185 | Фрезерование (снятие фаски) по длине ручным фрезеровочным станком | н/ч | has_variants | Р185
+Перечень_работ:186 | Фрезерование (снятие фаски) по торцу стационарным шлифовальным станком | н/ч | has_variants | Р186
+Перечень_работ:187 | Шлифовка поверхности доски | н/ч | has_variants | Р187
+Перечень_работ:188 | Шлифовка поверхности фанеры | н/ч | has_variants | Р188
+Перечень_работ:189 | Электромонтажные работы | н/ч | has_variants | Р189
+Перечень_работ:190 | Цинкование ПРАНС | н/ч | has_variants | Р190
+Перечень_работ:191 | Раскрой листовой стали толщиной 20мм на лазерном ЧПУ станке | м.п. | has_variants | Р191
+Перечень_работ:192 | Гибка на ЧПУ листогибе | н/ч | has_variants | Р192
+
+Отсутствие прямого соответствия не доказывает отсутствие функции: возможны замена, комплекс или намеренное исключение.
+Не возвращать все старые строки автоматически; каждое исключение требует проверки назначения.
+
+ПРОВЕРКА ПЕРЕДАЧИ ОБЪЁМА В production-v1
+{"sourceArea":2,"resolvedQty":2,"productionInput":1,"calculatedMeasure":1}
+Источник с синтетической площадью 2 м²; начальный ввод работы 1. Сверьте resolvedQty, productionInput и calculatedMeasure.
+
+ПРОВЕРКИ АУДИТА
+{"catalogIdsUnique":true,"operationIdsUnique":true,"sourceCoverageComplete":true,"materialCoverageComplete":true,"operationSchemaErrors":[]}
+SHA-256 входных файлов до и после чтения совпали. Цены, нормы, пользовательские данные и исполняемый код приложения не менялись.
+Построчные параметры всех материалов и крепежа: docs/research/material-work-hierarchy-audit-2026-12-09.json.
+Решения и предложения с учётом контекста предприятия: docs/material-work-hierarchy-design-2026-12-09.txt.

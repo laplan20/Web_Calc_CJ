@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const source=require('./inputs/shop-refresh/2026-11-24.json'),core=require('./dist/production-model-core.js'),data=require('./dist/production-catalog.js');
+const c={};c.window=c;for(const f of ['catalog.js','metal-catalog.js'])vm.runInNewContext(fs.readFileSync('dist/'+f,'utf8'),c);
+for(const change of source.materialChanges)assert.deepEqual(JSON.parse(JSON.stringify(c.CATALOG.find(x=>x.id===change.id))),change.after);
+const rate=2196.4607959711825,program=data.operations.find(x=>x.code==='Р112');
+assert.ok(Math.abs(core.calculateLine(program,{quantity:240}).plannedCost-2*rate)<1e-8,'Общие параметры без дублирования настроек изделия');
+assert.ok(Math.abs(core.calculateLine(program,{quantity:240}).amount-4162)<1e-8,'Тариф и себестоимость не смешиваются');
+assert.equal(data.operations.find(x=>x.code==='Р146.4').parameters.output_per_hour.value,135,'Более свежая норма не откатывается');
+assert.equal(data.panelSaw.operator_cost,rate);assert.equal(data.panelSaw.helper_cost,rate);
+const snapshot=structuredClone(program);snapshot.parameters.cost_per_person_hour.value=1435.608552631579;snapshot.cost_model.unit_cost=11.963404605263158;
+assert.ok(Math.abs(core.calculateLine(snapshot,{quantity:240}).plannedCost-2871.217105263158)<1e-8,'Старый снимок сохраняет свою ставку');
+const rates=require('./dist/operation-rates.json').rates;assert.equal(rates.length,33);assert.ok(rates.filter(x=>x.type!=='milling').every(x=>x.source.includes(source.file)));
+assert.ok(source.costParameters.every(x=>x.value===null||typeof x.value==='number'));
+console.log('SHOP workbook: 4 material revisions, resource rates without double SUMIFS, historical snapshots, plywood norm and equipment rates passed.');

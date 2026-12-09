@@ -1,0 +1,4481 @@
+{
+  "file": "SHOP_DATA_refershed.xlsm",
+  "sha256": "131dfab704364b0470baa96c48f9e1deb2c598e7fe4286bf613644b429df3e6e",
+  "materialChanges": [
+    {
+      "id": "Пиломатериалы:34",
+      "before": {
+        "id": "Пиломатериалы:34",
+        "sheet": "Пиломатериалы",
+        "row": 34,
+        "book": "Данные.xlsx",
+        "name": "Палубная доска, лиственница, сорт А, (28 × 90 × 3000 мм)",
+        "unit": "шт.",
+        "price": 800,
+        "priceCell": "O34",
+        "date": "",
+        "mass": 5.2164,
+        "kind": "material",
+        "category": "Доска палубная",
+        "note": "90",
+        "details": {
+          "№ п.п.": 32,
+          "Тип": "Доска палубная",
+          "Материал": "Лиственница",
+          "Наименование": "Палубная доска, лиственница, сорт А, (28х90х3000 мм)",
+          "Наименование нормативного документа": "ГОСТ 3916.1-2018",
+          "Ед. изм.": "шт.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": 28,
+          "Длина сечения, мм": 90,
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 3000,
+          "Масса 1 ед. изм., кг": 5.2164,
+          "Цена за ед. изм., руб": 800,
+          "Площадь поверхности, м2": 0.27,
+          "Площадь ВСЕХ поверхностей, м2": 0.708,
+          "Объем материала, м3": 0.00756,
+          "Коэф. запаса": 1.2,
+          "Примечание": 105820.10582010582,
+          "Коэфициент проходов фрезы": 4,
+          "Сортировка основных столбцов по алфавиту": "Доска"
+        },
+        "productivity": null,
+        "sourceName": "Палубная доска, лиственница, сорт А, (28х90х3000 мм)"
+      },
+      "after": {
+        "id": "Пиломатериалы:34",
+        "sheet": "Пиломатериалы",
+        "row": 34,
+        "book": "Данные.xlsx",
+        "name": "Палубная доска, лиственница, сорт А, (28 × 90 × 3000 мм)",
+        "unit": "шт.",
+        "price": 798,
+        "priceCell": "O34",
+        "date": "2026-05-19",
+        "mass": 5.2164,
+        "kind": "material",
+        "category": "Доска палубная",
+        "note": "90",
+        "details": {
+          "№ п.п.": 32,
+          "Тип": "Доска палубная",
+          "Материал": "Лиственница",
+          "Наименование": "Палубная доска, лиственница, сорт А, (28х90х3000 мм)",
+          "Наименование нормативного документа": "ГОСТ 3916.1-2018",
+          "Ед. изм.": "шт.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": 28,
+          "Длина сечения, мм": 90,
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 3000,
+          "Масса 1 ед. изм., кг": 5.2164,
+          "Цена за ед. изм., руб": 800,
+          "Площадь поверхности, м2": 0.27,
+          "Площадь ВСЕХ поверхностей, м2": 0.708,
+          "Объем материала, м3": 0.00756,
+          "Коэф. запаса": 1.2,
+          "Примечание": 105820.10582010582,
+          "Коэфициент проходов фрезы": 4,
+          "Сортировка основных столбцов по алфавиту": "Доска"
+        },
+        "productivity": null,
+        "sourceName": "Палубная доска, лиственница, сорт А, (28х90х3000 мм)",
+        "previousPrice": 800,
+        "previousDate": "",
+        "purchaseId": "purchase-151",
+        "purchaseSource": "Историческая цена заказа · purchase-151 · Все что из заказов.xlsx · Лист_1 · исходные строки 185 · 2026-05-19 · последняя 266 ₽/пог. м · Лиственница, палубная доска, сорт А, сечение 28×90 мм. Цена за доску 3000 мм = 266 ₽/пог. м × 3 м.",
+        "updateReason": "Лиственница, палубная доска, сорт А, сечение 28×90 мм. Цена за доску 3000 мм = 266 ₽/пог. м × 3 м.",
+        "priceFactor": 3
+      }
+    },
+    {
+      "id": "Пиломатериалы:37",
+      "before": {
+        "id": "Пиломатериалы:37",
+        "sheet": "Пиломатериалы",
+        "row": 37,
+        "book": "Данные.xlsx",
+        "name": "Палубная доска, лиственница, сорт А, (28 × 90 × 4000 мм)",
+        "unit": "шт.",
+        "price": 1050,
+        "priceCell": "O37",
+        "date": "",
+        "mass": 6.9552000000000005,
+        "kind": "material",
+        "category": "Доска палубная",
+        "note": "90",
+        "details": {
+          "№ п.п.": 35,
+          "Тип": "Доска палубная",
+          "Материал": "Лиственница",
+          "Наименование": "Палубная доска, лиственница, сорт А, (28х90х4000 мм)",
+          "Наименование нормативного документа": "ГОСТ 3916.1-2018",
+          "Ед. изм.": "шт.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": 28,
+          "Длина сечения, мм": 90,
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 4000,
+          "Масса 1 ед. изм., кг": 6.9552000000000005,
+          "Цена за ед. изм., руб": 1050,
+          "Площадь поверхности, м2": 0.36,
+          "Площадь ВСЕХ поверхностей, м2": 0.944,
+          "Объем материала, м3": 0.01008,
+          "Коэф. запаса": 1.2,
+          "Примечание": 104166.66666666666,
+          "Коэфициент проходов фрезы": 4,
+          "Сортировка основных столбцов по алфавиту": "Доска"
+        },
+        "productivity": null,
+        "sourceName": "Палубная доска, лиственница, сорт А, (28х90х4000 мм)"
+      },
+      "after": {
+        "id": "Пиломатериалы:37",
+        "sheet": "Пиломатериалы",
+        "row": 37,
+        "book": "Данные.xlsx",
+        "name": "Палубная доска, лиственница, сорт А, (28 × 90 × 4000 мм)",
+        "unit": "шт.",
+        "price": 1064,
+        "priceCell": "O37",
+        "date": "2026-05-19",
+        "mass": 6.9552000000000005,
+        "kind": "material",
+        "category": "Доска палубная",
+        "note": "90",
+        "details": {
+          "№ п.п.": 35,
+          "Тип": "Доска палубная",
+          "Материал": "Лиственница",
+          "Наименование": "Палубная доска, лиственница, сорт А, (28х90х4000 мм)",
+          "Наименование нормативного документа": "ГОСТ 3916.1-2018",
+          "Ед. изм.": "шт.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": 28,
+          "Длина сечения, мм": 90,
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 4000,
+          "Масса 1 ед. изм., кг": 6.9552000000000005,
+          "Цена за ед. изм., руб": 1050,
+          "Площадь поверхности, м2": 0.36,
+          "Площадь ВСЕХ поверхностей, м2": 0.944,
+          "Объем материала, м3": 0.01008,
+          "Коэф. запаса": 1.2,
+          "Примечание": 104166.66666666666,
+          "Коэфициент проходов фрезы": 4,
+          "Сортировка основных столбцов по алфавиту": "Доска"
+        },
+        "productivity": null,
+        "sourceName": "Палубная доска, лиственница, сорт А, (28х90х4000 мм)",
+        "previousPrice": 1050,
+        "previousDate": "",
+        "purchaseId": "purchase-151",
+        "purchaseSource": "Историческая цена заказа · purchase-151 · Все что из заказов.xlsx · Лист_1 · исходные строки 185 · 2026-05-19 · последняя 266 ₽/пог. м · Лиственница, палубная доска, сорт А, сечение 28×90 мм. Цена за доску 4000 мм = 266 ₽/пог. м × 4 м.",
+        "updateReason": "Лиственница, палубная доска, сорт А, сечение 28×90 мм. Цена за доску 4000 мм = 266 ₽/пог. м × 4 м.",
+        "priceFactor": 4
+      }
+    },
+    {
+      "id": "Металлопрокат:28",
+      "before": {
+        "id": "Металлопрокат:28",
+        "sheet": "Металлопрокат",
+        "row": 28,
+        "book": "Данные.xlsx",
+        "name": "Двутавр 12 Б1",
+        "unit": "м.п.",
+        "price": 1565.9999999999998,
+        "priceCell": "M28",
+        "date": "Обновил 25.03.25",
+        "mass": 8.7,
+        "kind": "material",
+        "category": "Двутавр",
+        "note": "-",
+        "details": {
+          "№ п.п.": 26,
+          "Тип": "Двутавр",
+          "Материал": "Нормальный",
+          "Наименование": "Двутавр 12 Б1",
+          "Наименование нормативного документа": "ГОСТ Р 57837-2017",
+          "Ед. изм.": "м.п.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": "-",
+          "Длина сечения, мм": "-",
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 11750,
+          "Масса 1 ед. изм., кг": 8.7,
+          "Цена за ед. изм., руб": 1565.9999999999998,
+          "Цена за 1 кг металла": 180,
+          "Площадь поверхности, м2": 0.043480307831598,
+          "Площадь ВСЕХ поверхностей, м2": 0.043480307831598,
+          "Объем материала, м3": 0.00009586962426437301,
+          "Коэф. запаса": 1.043,
+          "Актуальность цены": "Обновил 25.03.25",
+          "Площадь сечения (м2)": 0.001104,
+          "Периметр сечения (м)": 0.471,
+          "Сортировка основных столбцов по алфавиту": "Двутавр",
+          "Уникальные значения\n-Материал-": "Труба стальная"
+        },
+        "productivity": null
+      },
+      "after": {
+        "id": "Металлопрокат:28",
+        "sheet": "Металлопрокат",
+        "row": 28,
+        "book": "Данные.xlsx",
+        "name": "Двутавр 12 Б1",
+        "unit": "м.п.",
+        "price": 1257.95,
+        "priceCell": "M28",
+        "date": "2026-09-04",
+        "mass": 8.7,
+        "kind": "material",
+        "category": "Двутавр",
+        "note": "-",
+        "details": {
+          "№ п.п.": 26,
+          "Тип": "Двутавр",
+          "Материал": "Нормальный",
+          "Наименование": "Двутавр 12 Б1",
+          "Наименование нормативного документа": "ГОСТ Р 57837-2017",
+          "Ед. изм.": "м.п.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": "-",
+          "Длина сечения, мм": "-",
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 11750,
+          "Масса 1 ед. изм., кг": 8.7,
+          "Цена за ед. изм., руб": 1565.9999999999998,
+          "Цена за 1 кг металла": 180,
+          "Площадь поверхности, м2": 0.043480307831598,
+          "Площадь ВСЕХ поверхностей, м2": 0.043480307831598,
+          "Объем материала, м3": 0.00009586962426437301,
+          "Коэф. запаса": 1.043,
+          "Актуальность цены": "Обновил 25.03.25",
+          "Площадь сечения (м2)": 0.001104,
+          "Периметр сечения (м)": 0.471,
+          "Сортировка основных столбцов по алфавиту": "Двутавр",
+          "Уникальные значения\n-Материал-": "Труба стальная"
+        },
+        "productivity": null,
+        "previousPrice": 1565.9999999999998,
+        "previousDate": "Обновил 25.03.25",
+        "purchaseId": "purchase-1987",
+        "purchaseSource": "Историческая цена заказа · purchase-1987 · Все что из заказов.xlsx · Лист_1 · исходные строки 11021, 11925 · 2026-09-04 · последняя 1257.95 ₽/пог. м · Совпадают наименование профиля, размер 12 Б1 и единица длины: пог. м = м.п.",
+        "updateReason": "Совпадают наименование профиля, размер 12 Б1 и единица длины: пог. м = м.п.",
+        "priceFactor": 1
+      }
+    },
+    {
+      "id": "Металлопрокат:30",
+      "before": {
+        "id": "Металлопрокат:30",
+        "sheet": "Металлопрокат",
+        "row": 30,
+        "book": "Данные.xlsx",
+        "name": "Двутавр 16 Б1",
+        "unit": "м.п.",
+        "price": 2286,
+        "priceCell": "M30",
+        "date": "Обновил 25.03.25",
+        "mass": 12.7,
+        "kind": "material",
+        "category": "Двутавр",
+        "note": "-",
+        "details": {
+          "№ п.п.": 28,
+          "Тип": "Двутавр",
+          "Материал": "Нормальный",
+          "Наименование": "Двутавр 16 Б1",
+          "Наименование нормативного документа": "ГОСТ Р 57837-2017",
+          "Ед. изм.": "м.п.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": "-",
+          "Длина сечения, мм": "-",
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 11750,
+          "Масса 1 ед. изм., кг": 12.7,
+          "Цена за ед. изм., руб": 2286,
+          "Цена за 1 кг металла": 180,
+          "Площадь поверхности, м2": 0.05563393390674513,
+          "Площадь ВСЕХ поверхностей, м2": 0.05563393390674513,
+          "Объем материала, м3": 0.00014063196016296967,
+          "Коэф. запаса": 1.043,
+          "Актуальность цены": "Обновил 25.03.25",
+          "Площадь сечения (м2)": 0.00162,
+          "Периметр сечения (м)": 0.618,
+          "Сортировка основных столбцов по алфавиту": "Двутавр",
+          "Уникальные значения\n-Материал-": "Труба стальная"
+        },
+        "productivity": null
+      },
+      "after": {
+        "id": "Металлопрокат:30",
+        "sheet": "Металлопрокат",
+        "row": 30,
+        "book": "Данные.xlsx",
+        "name": "Двутавр 16 Б1",
+        "unit": "м.п.",
+        "price": 1836.28,
+        "priceCell": "M30",
+        "date": "2026-07-16",
+        "mass": 12.7,
+        "kind": "material",
+        "category": "Двутавр",
+        "note": "-",
+        "details": {
+          "№ п.п.": 28,
+          "Тип": "Двутавр",
+          "Материал": "Нормальный",
+          "Наименование": "Двутавр 16 Б1",
+          "Наименование нормативного документа": "ГОСТ Р 57837-2017",
+          "Ед. изм.": "м.п.",
+          "Толщина, мм": "-",
+          "Ширина сечения, мм ": "-",
+          "Длина сечения, мм": "-",
+          "Диаметр, мм": "-",
+          "Длина изделия, мм": 11750,
+          "Масса 1 ед. изм., кг": 12.7,
+          "Цена за ед. изм., руб": 2286,
+          "Цена за 1 кг металла": 180,
+          "Площадь поверхности, м2": 0.05563393390674513,
+          "Площадь ВСЕХ поверхностей, м2": 0.05563393390674513,
+          "Объем материала, м3": 0.00014063196016296967,
+          "Коэф. запаса": 1.043,
+          "Актуальность цены": "Обновил 25.03.25",
+          "Площадь сечения (м2)": 0.00162,
+          "Периметр сечения (м)": 0.618,
+          "Сортировка основных столбцов по алфавиту": "Двутавр",
+          "Уникальные значения\n-Материал-": "Труба стальная"
+        },
+        "productivity": null,
+        "previousPrice": 2286,
+        "previousDate": "Обновил 25.03.25",
+        "purchaseId": "purchase-1988",
+        "purchaseSource": "Историческая цена заказа · purchase-1988 · Все что из заказов.xlsx · Лист_1 · исходные строки 8632, 11401 · 2026-07-16 · последняя 1836.28 ₽/пог. м · Совпадают наименование профиля, размер 16 Б1 и единица длины: пог. м = м.п.",
+        "updateReason": "Совпадают наименование профиля, размер 16 Б1 и единица длины: пог. м = м.п.",
+        "priceFactor": 1
+      }
+    }
+  ],
+  "costParameters": [
+    {
+      "id": "production-Р91.Б",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D17"
+    },
+    {
+      "id": "production-Р91.Б",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D18"
+    },
+    {
+      "id": "production-Р23",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D33"
+    },
+    {
+      "id": "production-Р23",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D34"
+    },
+    {
+      "id": "production-Р46",
+      "key": "cost_per_person_hour",
+      "value": 1123.519736842105,
+      "cell": "D50"
+    },
+    {
+      "id": "production-Р46",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D51"
+    },
+    {
+      "id": "production-Р47",
+      "key": "cost_per_person_hour",
+      "value": 1123.519736842105,
+      "cell": "D67"
+    },
+    {
+      "id": "production-Р47",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D68"
+    },
+    {
+      "id": "production-Р77",
+      "key": "cost_per_person_hour",
+      "value": 1123.519736842105,
+      "cell": "D84"
+    },
+    {
+      "id": "production-Р77",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D85"
+    },
+    {
+      "id": "production-Р91",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D100"
+    },
+    {
+      "id": "production-Р91",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D101"
+    },
+    {
+      "id": "production-Р98",
+      "key": "cost_per_person_hour",
+      "value": 1123.519736842105,
+      "cell": "D117"
+    },
+    {
+      "id": "production-Р98",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D118"
+    },
+    {
+      "id": "production-Р107",
+      "key": "cost_per_person_hour",
+      "value": 1123.519736842105,
+      "cell": "D134"
+    },
+    {
+      "id": "production-Р107",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D135"
+    },
+    {
+      "id": "production-Р154",
+      "key": "cost_per_person_hour",
+      "value": 1123.519736842105,
+      "cell": "D151"
+    },
+    {
+      "id": "production-Р154",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D152"
+    },
+    {
+      "id": "production-Р177",
+      "key": "cost_per_person_hour",
+      "value": 1248.355263157895,
+      "cell": "D168"
+    },
+    {
+      "id": "production-Р177",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D169"
+    },
+    {
+      "id": "production-Р91.Ф",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D183"
+    },
+    {
+      "id": "production-Р91.Ф",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D184"
+    },
+    {
+      "id": "production-Р99",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D200"
+    },
+    {
+      "id": "production-Р99",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D201"
+    },
+    {
+      "id": "production-Р101",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D216"
+    },
+    {
+      "id": "production-Р101",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D217"
+    },
+    {
+      "id": "production-Р5",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D233"
+    },
+    {
+      "id": "production-Р5",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D234"
+    },
+    {
+      "id": "production-Р48",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D250"
+    },
+    {
+      "id": "production-Р48",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D251"
+    },
+    {
+      "id": "production-Р158",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D267"
+    },
+    {
+      "id": "production-Р158",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D268"
+    },
+    {
+      "id": "production-Р185",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D284"
+    },
+    {
+      "id": "production-Р185",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D285"
+    },
+    {
+      "id": "production-Р186",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D301"
+    },
+    {
+      "id": "production-Р186",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D302"
+    },
+    {
+      "id": "production-Р187",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D318"
+    },
+    {
+      "id": "production-Р187",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D319"
+    },
+    {
+      "id": "production-Р188",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D335"
+    },
+    {
+      "id": "production-Р188",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D336"
+    },
+    {
+      "id": "production-Р3",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D352"
+    },
+    {
+      "id": "production-Р3",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D353"
+    },
+    {
+      "id": "production-Р25",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D369"
+    },
+    {
+      "id": "production-Р25",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D370"
+    },
+    {
+      "id": "production-Р42",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D386"
+    },
+    {
+      "id": "production-Р42",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D387"
+    },
+    {
+      "id": "production-Р20",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D403"
+    },
+    {
+      "id": "production-Р20",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D404"
+    },
+    {
+      "id": "production-Р21",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D420"
+    },
+    {
+      "id": "production-Р21",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D421"
+    },
+    {
+      "id": "production-Р152",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D437"
+    },
+    {
+      "id": "production-Р152",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D438"
+    },
+    {
+      "id": "production-wood-board-trimming",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D453"
+    },
+    {
+      "id": "production-wood-board-trimming",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D454"
+    },
+    {
+      "id": "production-ФРС.1",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D469"
+    },
+    {
+      "id": "production-ФРС.1",
+      "key": "cost_per_machine_hour",
+      "value": 148.5044,
+      "cell": "D470"
+    },
+    {
+      "id": "production-ФРС.2",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D485"
+    },
+    {
+      "id": "production-ФРС.2",
+      "key": "cost_per_machine_hour",
+      "value": 148.5044,
+      "cell": "D486"
+    },
+    {
+      "id": "production-ФРС.3",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D501"
+    },
+    {
+      "id": "production-ФРС.3",
+      "key": "cost_per_machine_hour",
+      "value": 148.5044,
+      "cell": "D502"
+    },
+    {
+      "id": "production-ФРС.ОП",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D517"
+    },
+    {
+      "id": "production-ФРС.ОП",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D518"
+    },
+    {
+      "id": "production-ФРС.ПЗ",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D533"
+    },
+    {
+      "id": "production-ФРС.ПЗ",
+      "key": "cost_per_machine_hour",
+      "value": 108.5044,
+      "cell": "D534"
+    },
+    {
+      "id": "production-ФРС.ПОМ",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D549"
+    },
+    {
+      "id": "production-ФРС.ПОМ",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D550"
+    },
+    {
+      "id": "production-ФРС.КАРТА",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D565"
+    },
+    {
+      "id": "production-ФРС.КАРТА",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D566"
+    },
+    {
+      "id": "production-Р127",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D582"
+    },
+    {
+      "id": "production-Р127",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D583"
+    },
+    {
+      "id": "production-Р92",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D599"
+    },
+    {
+      "id": "production-Р92",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D600"
+    },
+    {
+      "id": "production-Р18",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D617"
+    },
+    {
+      "id": "production-Р18",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D618"
+    },
+    {
+      "id": "production-Р100",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D634"
+    },
+    {
+      "id": "production-Р100",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D635"
+    },
+    {
+      "id": "production-Р79",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D651"
+    },
+    {
+      "id": "production-Р79",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D652"
+    },
+    {
+      "id": "production-Р80",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D668"
+    },
+    {
+      "id": "production-Р80",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D669"
+    },
+    {
+      "id": "production-Р78",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D685"
+    },
+    {
+      "id": "production-Р78",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D686"
+    },
+    {
+      "id": "production-Р93",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D702"
+    },
+    {
+      "id": "production-Р93",
+      "key": "cost_per_machine_hour",
+      "value": 1041.666666666667,
+      "cell": "D703"
+    },
+    {
+      "id": "production-Р43",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D719"
+    },
+    {
+      "id": "production-Р43",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D720"
+    },
+    {
+      "id": "production-Р190",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D736"
+    },
+    {
+      "id": "production-Р190",
+      "key": "cost_per_machine_hour",
+      "value": 500,
+      "cell": "D737"
+    },
+    {
+      "id": "production-Р22",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D754"
+    },
+    {
+      "id": "production-Р22",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D755"
+    },
+    {
+      "id": "production-Р36",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D770"
+    },
+    {
+      "id": "production-Р36",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D771"
+    },
+    {
+      "id": "production-Р38",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D786"
+    },
+    {
+      "id": "production-Р38",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D787"
+    },
+    {
+      "id": "production-Р39",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D802"
+    },
+    {
+      "id": "production-Р39",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D803"
+    },
+    {
+      "id": "production-ОГР",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D817"
+    },
+    {
+      "id": "production-ОГР",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D818"
+    },
+    {
+      "id": "production-Р155",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D834"
+    },
+    {
+      "id": "production-Р155",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D835"
+    },
+    {
+      "id": "production-Р157",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D868"
+    },
+    {
+      "id": "production-Р157",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D869"
+    },
+    {
+      "id": "production-Р156",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D885"
+    },
+    {
+      "id": "production-Р156",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D886"
+    },
+    {
+      "id": "production-Р52",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D902"
+    },
+    {
+      "id": "production-Р52",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D903"
+    },
+    {
+      "id": "production-Р144.П",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D919"
+    },
+    {
+      "id": "production-Р144.П",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D920"
+    },
+    {
+      "id": "production-Р144",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D937"
+    },
+    {
+      "id": "production-Р144",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D938"
+    },
+    {
+      "id": "production-Р153",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D954"
+    },
+    {
+      "id": "production-Р153",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D955"
+    },
+    {
+      "id": "production-Р19",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D971"
+    },
+    {
+      "id": "production-Р19",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D972"
+    },
+    {
+      "id": "production-Р95",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D988"
+    },
+    {
+      "id": "production-Р95",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D989"
+    },
+    {
+      "id": "production-Р96",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1005"
+    },
+    {
+      "id": "production-Р96",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1006"
+    },
+    {
+      "id": "production-Р151",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1022"
+    },
+    {
+      "id": "production-Р151",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1023"
+    },
+    {
+      "id": "production-Р163",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1039"
+    },
+    {
+      "id": "production-Р163",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1040"
+    },
+    {
+      "id": "production-М22",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1056"
+    },
+    {
+      "id": "production-М22",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1057"
+    },
+    {
+      "id": "production-М36",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1072"
+    },
+    {
+      "id": "production-М36",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1073"
+    },
+    {
+      "id": "production-М40",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1088"
+    },
+    {
+      "id": "production-М40",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1089"
+    },
+    {
+      "id": "production-М33",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1104"
+    },
+    {
+      "id": "production-М33",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1105"
+    },
+    {
+      "id": "production-М35",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1120"
+    },
+    {
+      "id": "production-М35",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1121"
+    },
+    {
+      "id": "production-М30",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1136"
+    },
+    {
+      "id": "production-М30",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1137"
+    },
+    {
+      "id": "production-М25А",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1152"
+    },
+    {
+      "id": "production-М25А",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1153"
+    },
+    {
+      "id": "production-М25Б",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1168"
+    },
+    {
+      "id": "production-М25Б",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1169"
+    },
+    {
+      "id": "production-М41",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1184"
+    },
+    {
+      "id": "production-М41",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1185"
+    },
+    {
+      "id": "production-М45",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1200"
+    },
+    {
+      "id": "production-М45",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1201"
+    },
+    {
+      "id": "production-М42",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1216"
+    },
+    {
+      "id": "production-М42",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1217"
+    },
+    {
+      "id": "production-М26",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1232"
+    },
+    {
+      "id": "production-М26",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1233"
+    },
+    {
+      "id": "production-М38",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1248"
+    },
+    {
+      "id": "production-М38",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1249"
+    },
+    {
+      "id": "production-М04",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1264"
+    },
+    {
+      "id": "production-М04",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1265"
+    },
+    {
+      "id": "production-М34",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1280"
+    },
+    {
+      "id": "production-М34",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1281"
+    },
+    {
+      "id": "production-М32",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1296"
+    },
+    {
+      "id": "production-М32",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1297"
+    },
+    {
+      "id": "production-М28",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1312"
+    },
+    {
+      "id": "production-М28",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1313"
+    },
+    {
+      "id": "production-НАСТ",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D1327"
+    },
+    {
+      "id": "production-НАСТ",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1328"
+    },
+    {
+      "id": "production-М21",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1343"
+    },
+    {
+      "id": "production-М21",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1344"
+    },
+    {
+      "id": "production-М02",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1359"
+    },
+    {
+      "id": "production-М02",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1360"
+    },
+    {
+      "id": "production-М23",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1375"
+    },
+    {
+      "id": "production-М23",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1376"
+    },
+    {
+      "id": "production-М03",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1391"
+    },
+    {
+      "id": "production-М03",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1392"
+    },
+    {
+      "id": "production-М24",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1407"
+    },
+    {
+      "id": "production-М24",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1408"
+    },
+    {
+      "id": "production-М13",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1423"
+    },
+    {
+      "id": "production-М13",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1424"
+    },
+    {
+      "id": "production-М11",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1439"
+    },
+    {
+      "id": "production-М11",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1440"
+    },
+    {
+      "id": "production-М12",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1455"
+    },
+    {
+      "id": "production-М12",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1456"
+    },
+    {
+      "id": "production-М10",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1471"
+    },
+    {
+      "id": "production-М10",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1472"
+    },
+    {
+      "id": "production-М08",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1487"
+    },
+    {
+      "id": "production-М08",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1488"
+    },
+    {
+      "id": "production-М17",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1503"
+    },
+    {
+      "id": "production-М17",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1504"
+    },
+    {
+      "id": "production-М15",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1519"
+    },
+    {
+      "id": "production-М15",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1520"
+    },
+    {
+      "id": "production-М16",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1535"
+    },
+    {
+      "id": "production-М16",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1536"
+    },
+    {
+      "id": "production-М01",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1551"
+    },
+    {
+      "id": "production-М01",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1552"
+    },
+    {
+      "id": "production-М27",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1567"
+    },
+    {
+      "id": "production-М27",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1568"
+    },
+    {
+      "id": "production-М31",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1583"
+    },
+    {
+      "id": "production-М31",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1584"
+    },
+    {
+      "id": "production-М05",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1599"
+    },
+    {
+      "id": "production-М05",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1600"
+    },
+    {
+      "id": "production-М19",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1615"
+    },
+    {
+      "id": "production-М19",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1616"
+    },
+    {
+      "id": "production-М43",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1631"
+    },
+    {
+      "id": "production-М43",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1632"
+    },
+    {
+      "id": "production-М44",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1647"
+    },
+    {
+      "id": "production-М44",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1648"
+    },
+    {
+      "id": "production-М06",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1663"
+    },
+    {
+      "id": "production-М06",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1664"
+    },
+    {
+      "id": "production-М20",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1679"
+    },
+    {
+      "id": "production-М20",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1680"
+    },
+    {
+      "id": "production-М07",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1695"
+    },
+    {
+      "id": "production-М07",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1696"
+    },
+    {
+      "id": "production-М14",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1711"
+    },
+    {
+      "id": "production-М14",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1712"
+    },
+    {
+      "id": "production-М46",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1727"
+    },
+    {
+      "id": "production-М46",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1728"
+    },
+    {
+      "id": "production-М09",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1743"
+    },
+    {
+      "id": "production-М09",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1744"
+    },
+    {
+      "id": "production-М29",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1759"
+    },
+    {
+      "id": "production-М29",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1760"
+    },
+    {
+      "id": "production-М39",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1775"
+    },
+    {
+      "id": "production-М39",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1776"
+    },
+    {
+      "id": "production-М37",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1791"
+    },
+    {
+      "id": "production-М37",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1792"
+    },
+    {
+      "id": "production-Р34",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1809"
+    },
+    {
+      "id": "production-Р34",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1810"
+    },
+    {
+      "id": "production-Р35",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D1826"
+    },
+    {
+      "id": "production-Р35",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1827"
+    },
+    {
+      "id": "production-Р40",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D1842"
+    },
+    {
+      "id": "production-Р40",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1843"
+    },
+    {
+      "id": "production-Р41",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D1858"
+    },
+    {
+      "id": "production-Р41",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1859"
+    },
+    {
+      "id": "production-Р49",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D1874"
+    },
+    {
+      "id": "production-Р49",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1875"
+    },
+    {
+      "id": "production-Р81",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1892"
+    },
+    {
+      "id": "production-Р81",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1893"
+    },
+    {
+      "id": "production-Р82",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1909"
+    },
+    {
+      "id": "production-Р82",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D1910"
+    },
+    {
+      "id": "production-Р83",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1926"
+    },
+    {
+      "id": "production-Р83",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D1927"
+    },
+    {
+      "id": "production-Р94",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1943"
+    },
+    {
+      "id": "production-Р94",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1944"
+    },
+    {
+      "id": "production-Р108",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1960"
+    },
+    {
+      "id": "production-Р108",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D1961"
+    },
+    {
+      "id": "production-Р84",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1977"
+    },
+    {
+      "id": "production-Р84",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D1978"
+    },
+    {
+      "id": "production-Р86",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D1994"
+    },
+    {
+      "id": "production-Р86",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D1995"
+    },
+    {
+      "id": "production-Р88",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D2011"
+    },
+    {
+      "id": "production-Р88",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D2012"
+    },
+    {
+      "id": "production-Р89",
+      "key": "cost_per_person_hour",
+      "value": 2534.377841505211,
+      "cell": "D2028"
+    },
+    {
+      "id": "production-Р89",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D2029"
+    },
+    {
+      "id": "production-Р4",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2046"
+    },
+    {
+      "id": "production-Р4",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2047"
+    },
+    {
+      "id": "production-Р150",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2063"
+    },
+    {
+      "id": "production-Р150",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2064"
+    },
+    {
+      "id": "production-Р24",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2079"
+    },
+    {
+      "id": "production-Р24",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2080"
+    },
+    {
+      "id": "production-Р149",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2096"
+    },
+    {
+      "id": "production-Р149",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2097"
+    },
+    {
+      "id": "production-Р97",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2113"
+    },
+    {
+      "id": "production-Р97",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2114"
+    },
+    {
+      "id": "production-Р161",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2130"
+    },
+    {
+      "id": "production-Р161",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2131"
+    },
+    {
+      "id": "production-Т17",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2147"
+    },
+    {
+      "id": "production-Т17",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2148"
+    },
+    {
+      "id": "production-Т13",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2162"
+    },
+    {
+      "id": "production-Т13",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2163"
+    },
+    {
+      "id": "production-Т24",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2178"
+    },
+    {
+      "id": "production-Т24",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2179"
+    },
+    {
+      "id": "production-Т22",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2194"
+    },
+    {
+      "id": "production-Т22",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2195"
+    },
+    {
+      "id": "production-Т12",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2210"
+    },
+    {
+      "id": "production-Т12",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2211"
+    },
+    {
+      "id": "production-Т18",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2225"
+    },
+    {
+      "id": "production-Т18",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2226"
+    },
+    {
+      "id": "production-Т06",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2241"
+    },
+    {
+      "id": "production-Т06",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2242"
+    },
+    {
+      "id": "production-Т19",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2257"
+    },
+    {
+      "id": "production-Т19",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2258"
+    },
+    {
+      "id": "production-Т16",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2273"
+    },
+    {
+      "id": "production-Т16",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2274"
+    },
+    {
+      "id": "production-Т20",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2289"
+    },
+    {
+      "id": "production-Т20",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2290"
+    },
+    {
+      "id": "production-Т21",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2305"
+    },
+    {
+      "id": "production-Т21",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2306"
+    },
+    {
+      "id": "production-Т25",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2321"
+    },
+    {
+      "id": "production-Т25",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2322"
+    },
+    {
+      "id": "production-Т02",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2337"
+    },
+    {
+      "id": "production-Т02",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2338"
+    },
+    {
+      "id": "production-Т03",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2352"
+    },
+    {
+      "id": "production-Т03",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2353"
+    },
+    {
+      "id": "production-Т09",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2368"
+    },
+    {
+      "id": "production-Т09",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2369"
+    },
+    {
+      "id": "production-Т07",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2384"
+    },
+    {
+      "id": "production-Т07",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2385"
+    },
+    {
+      "id": "production-Т08",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2400"
+    },
+    {
+      "id": "production-Т08",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2401"
+    },
+    {
+      "id": "production-Т14",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2416"
+    },
+    {
+      "id": "production-Т14",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2417"
+    },
+    {
+      "id": "production-Т05",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2431"
+    },
+    {
+      "id": "production-Т05",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2432"
+    },
+    {
+      "id": "production-Т04",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2447"
+    },
+    {
+      "id": "production-Т04",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2448"
+    },
+    {
+      "id": "production-Т01",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2462"
+    },
+    {
+      "id": "production-Т01",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2463"
+    },
+    {
+      "id": "production-Т15",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2478"
+    },
+    {
+      "id": "production-Т15",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2479"
+    },
+    {
+      "id": "production-Т11",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2494"
+    },
+    {
+      "id": "production-Т11",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2495"
+    },
+    {
+      "id": "production-Т10",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2510"
+    },
+    {
+      "id": "production-Т10",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2511"
+    },
+    {
+      "id": "production-Т23",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2526"
+    },
+    {
+      "id": "production-Т23",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2527"
+    },
+    {
+      "id": "production-Р189",
+      "key": "cost_per_person_hour",
+      "value": 1747.697368421052,
+      "cell": "D2544"
+    },
+    {
+      "id": "production-Р189",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2545"
+    },
+    {
+      "id": "production-ВАЛ.Ч",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2562"
+    },
+    {
+      "id": "production-ВАЛ.Ч",
+      "key": "cost_per_machine_hour",
+      "value": 215,
+      "cell": "D2563"
+    },
+    {
+      "id": "production-Р103.P10",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2579"
+    },
+    {
+      "id": "production-Р103.P10",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D2580"
+    },
+    {
+      "id": "production-Р192",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2596"
+    },
+    {
+      "id": "production-Р192",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2597"
+    },
+    {
+      "id": "production-Р10",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2613"
+    },
+    {
+      "id": "production-Р10",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2614"
+    },
+    {
+      "id": "production-Р11",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2630"
+    },
+    {
+      "id": "production-Р11",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2631"
+    },
+    {
+      "id": "production-Р12",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2647"
+    },
+    {
+      "id": "production-Р12",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2648"
+    },
+    {
+      "id": "production-Р13",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2664"
+    },
+    {
+      "id": "production-Р13",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2665"
+    },
+    {
+      "id": "production-Р14",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2681"
+    },
+    {
+      "id": "production-Р14",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2682"
+    },
+    {
+      "id": "production-Р9",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2698"
+    },
+    {
+      "id": "production-Р9",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2699"
+    },
+    {
+      "id": "production-Р15",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2715"
+    },
+    {
+      "id": "production-Р15",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2716"
+    },
+    {
+      "id": "production-Р103.P09",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2732"
+    },
+    {
+      "id": "production-Р103.P09",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2733"
+    },
+    {
+      "id": "production-Р110",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2749"
+    },
+    {
+      "id": "production-Р110",
+      "key": "cost_per_machine_hour",
+      "value": 40,
+      "cell": "D2750"
+    },
+    {
+      "id": "production-Р16.П",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2766"
+    },
+    {
+      "id": "production-Р16.П",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2767"
+    },
+    {
+      "id": "production-Р16.С",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2783"
+    },
+    {
+      "id": "production-Р16.С",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2784"
+    },
+    {
+      "id": "production-Р119",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2800"
+    },
+    {
+      "id": "production-Р119",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2801"
+    },
+    {
+      "id": "production-Р120",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2818"
+    },
+    {
+      "id": "production-Р120",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2819"
+    },
+    {
+      "id": "production-Р121",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2836"
+    },
+    {
+      "id": "production-Р121",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2837"
+    },
+    {
+      "id": "production-Р122",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2854"
+    },
+    {
+      "id": "production-Р122",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2855"
+    },
+    {
+      "id": "production-Р123",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2872"
+    },
+    {
+      "id": "production-Р123",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2873"
+    },
+    {
+      "id": "production-Р124",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2890"
+    },
+    {
+      "id": "production-Р124",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2891"
+    },
+    {
+      "id": "production-Р118",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2908"
+    },
+    {
+      "id": "production-Р118",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2909"
+    },
+    {
+      "id": "production-Р125",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2926"
+    },
+    {
+      "id": "production-Р125",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2927"
+    },
+    {
+      "id": "production-Р16.А",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2943"
+    },
+    {
+      "id": "production-Р16.А",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2944"
+    },
+    {
+      "id": "production-АБР.P01",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2959"
+    },
+    {
+      "id": "production-АБР.P01",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2960"
+    },
+    {
+      "id": "production-Р126",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D2976"
+    },
+    {
+      "id": "production-Р126",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2977"
+    },
+    {
+      "id": "production-Р103.P01",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D2994"
+    },
+    {
+      "id": "production-Р103.P01",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D2995"
+    },
+    {
+      "id": "production-Р111",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3011"
+    },
+    {
+      "id": "production-Р111",
+      "key": "cost_per_machine_hour",
+      "value": 300,
+      "cell": "D3012"
+    },
+    {
+      "id": "production-Р17",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3028"
+    },
+    {
+      "id": "production-Р17",
+      "key": "cost_per_machine_hour",
+      "value": 157.5,
+      "cell": "D3029"
+    },
+    {
+      "id": "production-Р103.P41",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3045"
+    },
+    {
+      "id": "production-Р103.P41",
+      "key": "cost_per_machine_hour",
+      "value": 0,
+      "cell": "D3046"
+    },
+    {
+      "id": "production-Р133",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3062"
+    },
+    {
+      "id": "production-Р133",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3063"
+    },
+    {
+      "id": "production-Р134",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3079"
+    },
+    {
+      "id": "production-Р134",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3080"
+    },
+    {
+      "id": "production-Р135",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3096"
+    },
+    {
+      "id": "production-Р135",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3097"
+    },
+    {
+      "id": "production-Р136",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3130"
+    },
+    {
+      "id": "production-Р136",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3131"
+    },
+    {
+      "id": "production-Р137",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3164"
+    },
+    {
+      "id": "production-Р137",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3165"
+    },
+    {
+      "id": "production-Р138",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3198"
+    },
+    {
+      "id": "production-Р138",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3199"
+    },
+    {
+      "id": "production-Р130",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3232"
+    },
+    {
+      "id": "production-Р130",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3233"
+    },
+    {
+      "id": "production-Р131",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3266"
+    },
+    {
+      "id": "production-Р131",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3267"
+    },
+    {
+      "id": "production-Р132",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3300"
+    },
+    {
+      "id": "production-Р132",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3301"
+    },
+    {
+      "id": "production-Р191",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3317"
+    },
+    {
+      "id": "production-Р191",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3318"
+    },
+    {
+      "id": "production-Р129",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3334"
+    },
+    {
+      "id": "production-Р129",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3335"
+    },
+    {
+      "id": "production-Р103.P02",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3351"
+    },
+    {
+      "id": "production-Р103.P02",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3352"
+    },
+    {
+      "id": "production-Р112",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3368"
+    },
+    {
+      "id": "production-Р112",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3369"
+    },
+    {
+      "id": "production-Р142",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3401"
+    },
+    {
+      "id": "production-Р142",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3402"
+    },
+    {
+      "id": "production-Р103.P04",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3418"
+    },
+    {
+      "id": "production-Р103.P04",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3419"
+    },
+    {
+      "id": "production-Р115",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3435"
+    },
+    {
+      "id": "production-Р115",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3436"
+    },
+    {
+      "id": "production-Р85",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3452"
+    },
+    {
+      "id": "production-Р85",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3453"
+    },
+    {
+      "id": "production-Р140.1",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3468"
+    },
+    {
+      "id": "production-Р140.1",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3469"
+    },
+    {
+      "id": "production-Р140.2",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3484"
+    },
+    {
+      "id": "production-Р140.2",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3485"
+    },
+    {
+      "id": "production-Р140.3",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3500"
+    },
+    {
+      "id": "production-Р140.3",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3501"
+    },
+    {
+      "id": "production-Р140.4",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3516"
+    },
+    {
+      "id": "production-Р140.4",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3517"
+    },
+    {
+      "id": "production-Р140.5",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3532"
+    },
+    {
+      "id": "production-Р140.5",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3533"
+    },
+    {
+      "id": "production-Р140.6",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3548"
+    },
+    {
+      "id": "production-Р140.6",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3549"
+    },
+    {
+      "id": "production-Р140.8",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3564"
+    },
+    {
+      "id": "production-Р140.8",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3565"
+    },
+    {
+      "id": "production-Р140.10",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3580"
+    },
+    {
+      "id": "production-Р140.10",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3581"
+    },
+    {
+      "id": "production-Р140.12",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3596"
+    },
+    {
+      "id": "production-Р140.12",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3597"
+    },
+    {
+      "id": "production-Р140.16",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3612"
+    },
+    {
+      "id": "production-Р140.16",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3613"
+    },
+    {
+      "id": "production-Р140.20",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3628"
+    },
+    {
+      "id": "production-Р140.20",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3629"
+    },
+    {
+      "id": "production-Р103.P03",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3645"
+    },
+    {
+      "id": "production-Р103.P03",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3646"
+    },
+    {
+      "id": "production-Р113",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3662"
+    },
+    {
+      "id": "production-Р113",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3663"
+    },
+    {
+      "id": "production-Р145",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3678"
+    },
+    {
+      "id": "production-Р145",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3679"
+    },
+    {
+      "id": "production-Р103.P05",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3695"
+    },
+    {
+      "id": "production-Р103.P05",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3696"
+    },
+    {
+      "id": "production-Р116",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3712"
+    },
+    {
+      "id": "production-Р116",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3713"
+    },
+    {
+      "id": "production-Р87",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D3729"
+    },
+    {
+      "id": "production-Р87",
+      "key": "cost_per_machine_hour",
+      "value": 200,
+      "cell": "D3730"
+    },
+    {
+      "id": "production-Р56",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3746"
+    },
+    {
+      "id": "production-Р56",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3747"
+    },
+    {
+      "id": "production-Р58",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3763"
+    },
+    {
+      "id": "production-Р58",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3764"
+    },
+    {
+      "id": "production-Р65",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3780"
+    },
+    {
+      "id": "production-Р65",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3781"
+    },
+    {
+      "id": "production-Р66",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3797"
+    },
+    {
+      "id": "production-Р66",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3798"
+    },
+    {
+      "id": "production-Р69",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3814"
+    },
+    {
+      "id": "production-Р69",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3815"
+    },
+    {
+      "id": "production-Р70",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3831"
+    },
+    {
+      "id": "production-Р70",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3832"
+    },
+    {
+      "id": "production-Р71",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3848"
+    },
+    {
+      "id": "production-Р71",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3849"
+    },
+    {
+      "id": "production-Р72",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3865"
+    },
+    {
+      "id": "production-Р72",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3866"
+    },
+    {
+      "id": "production-Р73",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3882"
+    },
+    {
+      "id": "production-Р73",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3883"
+    },
+    {
+      "id": "production-Р74",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3899"
+    },
+    {
+      "id": "production-Р74",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3900"
+    },
+    {
+      "id": "production-Р75",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3916"
+    },
+    {
+      "id": "production-Р75",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3917"
+    },
+    {
+      "id": "production-Р76",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3933"
+    },
+    {
+      "id": "production-Р76",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3934"
+    },
+    {
+      "id": "production-Р53",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3950"
+    },
+    {
+      "id": "production-Р53",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3951"
+    },
+    {
+      "id": "production-Р54",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3967"
+    },
+    {
+      "id": "production-Р54",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3968"
+    },
+    {
+      "id": "production-Р55",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D3984"
+    },
+    {
+      "id": "production-Р55",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D3985"
+    },
+    {
+      "id": "production-Р57",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4001"
+    },
+    {
+      "id": "production-Р57",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4002"
+    },
+    {
+      "id": "production-Р59",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4018"
+    },
+    {
+      "id": "production-Р59",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4019"
+    },
+    {
+      "id": "production-Р60",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4035"
+    },
+    {
+      "id": "production-Р60",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4036"
+    },
+    {
+      "id": "production-Р61",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4052"
+    },
+    {
+      "id": "production-Р61",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4053"
+    },
+    {
+      "id": "production-Р62",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4069"
+    },
+    {
+      "id": "production-Р62",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4070"
+    },
+    {
+      "id": "production-Р63",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4086"
+    },
+    {
+      "id": "production-Р63",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4087"
+    },
+    {
+      "id": "production-Р64",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4103"
+    },
+    {
+      "id": "production-Р64",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4104"
+    },
+    {
+      "id": "production-Р67",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4120"
+    },
+    {
+      "id": "production-Р67",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4121"
+    },
+    {
+      "id": "production-Р68",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4137"
+    },
+    {
+      "id": "production-Р68",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4138"
+    },
+    {
+      "id": "production-П56",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4154"
+    },
+    {
+      "id": "production-П56",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4155"
+    },
+    {
+      "id": "production-П65",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4171"
+    },
+    {
+      "id": "production-П65",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4172"
+    },
+    {
+      "id": "production-П69",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4188"
+    },
+    {
+      "id": "production-П69",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4189"
+    },
+    {
+      "id": "production-П71",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4205"
+    },
+    {
+      "id": "production-П71",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4206"
+    },
+    {
+      "id": "production-П73",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4222"
+    },
+    {
+      "id": "production-П73",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4223"
+    },
+    {
+      "id": "production-П75",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4239"
+    },
+    {
+      "id": "production-П75",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4240"
+    },
+    {
+      "id": "production-П53",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4256"
+    },
+    {
+      "id": "production-П53",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4257"
+    },
+    {
+      "id": "production-П55",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4273"
+    },
+    {
+      "id": "production-П55",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4274"
+    },
+    {
+      "id": "production-П59",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4290"
+    },
+    {
+      "id": "production-П59",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4291"
+    },
+    {
+      "id": "production-П61",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4307"
+    },
+    {
+      "id": "production-П61",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4308"
+    },
+    {
+      "id": "production-П63",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4324"
+    },
+    {
+      "id": "production-П63",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4325"
+    },
+    {
+      "id": "production-П67",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4341"
+    },
+    {
+      "id": "production-П67",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4342"
+    },
+    {
+      "id": "production-П58",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4357"
+    },
+    {
+      "id": "production-П58",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4358"
+    },
+    {
+      "id": "production-П66",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4373"
+    },
+    {
+      "id": "production-П66",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4374"
+    },
+    {
+      "id": "production-П70",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4389"
+    },
+    {
+      "id": "production-П70",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4390"
+    },
+    {
+      "id": "production-П72",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4405"
+    },
+    {
+      "id": "production-П72",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4406"
+    },
+    {
+      "id": "production-П74",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4421"
+    },
+    {
+      "id": "production-П74",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4422"
+    },
+    {
+      "id": "production-П76",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4437"
+    },
+    {
+      "id": "production-П76",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4438"
+    },
+    {
+      "id": "production-П54",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4453"
+    },
+    {
+      "id": "production-П54",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4454"
+    },
+    {
+      "id": "production-П57",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4469"
+    },
+    {
+      "id": "production-П57",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4470"
+    },
+    {
+      "id": "production-П60",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4485"
+    },
+    {
+      "id": "production-П60",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4486"
+    },
+    {
+      "id": "production-П62",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4501"
+    },
+    {
+      "id": "production-П62",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4502"
+    },
+    {
+      "id": "production-П64",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4517"
+    },
+    {
+      "id": "production-П64",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4518"
+    },
+    {
+      "id": "production-П68",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4533"
+    },
+    {
+      "id": "production-П68",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4534"
+    },
+    {
+      "id": "production-Р103.P06",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D4550"
+    },
+    {
+      "id": "production-Р103.P06",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4551"
+    },
+    {
+      "id": "production-Р114",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D4567"
+    },
+    {
+      "id": "production-Р114",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4568"
+    },
+    {
+      "id": "production-Р143",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4584"
+    },
+    {
+      "id": "production-Р143",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4585"
+    },
+    {
+      "id": "production-Р147",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4601"
+    },
+    {
+      "id": "production-Р147",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4602"
+    },
+    {
+      "id": "production-Р103.P07",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D4618"
+    },
+    {
+      "id": "production-Р103.P07",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4619"
+    },
+    {
+      "id": "production-Р117",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D4635"
+    },
+    {
+      "id": "production-Р117",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4636"
+    },
+    {
+      "id": "production-Р146.3",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4652"
+    },
+    {
+      "id": "production-Р146.3",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4653"
+    },
+    {
+      "id": "production-Р146.4",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4669"
+    },
+    {
+      "id": "production-Р146.4",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4670"
+    },
+    {
+      "id": "production-Р146.6",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4686"
+    },
+    {
+      "id": "production-Р146.6",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4687"
+    },
+    {
+      "id": "production-Р146.9",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4703"
+    },
+    {
+      "id": "production-Р146.9",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4704"
+    },
+    {
+      "id": "production-Р146.10",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4720"
+    },
+    {
+      "id": "production-Р146.10",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4721"
+    },
+    {
+      "id": "production-Р146.12",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4737"
+    },
+    {
+      "id": "production-Р146.12",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4738"
+    },
+    {
+      "id": "production-Р146.15",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4754"
+    },
+    {
+      "id": "production-Р146.15",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4755"
+    },
+    {
+      "id": "production-Р146.18",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4771"
+    },
+    {
+      "id": "production-Р146.18",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4772"
+    },
+    {
+      "id": "production-Р146.21",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4788"
+    },
+    {
+      "id": "production-Р146.21",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4789"
+    },
+    {
+      "id": "production-Р146.27",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4805"
+    },
+    {
+      "id": "production-Р146.27",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4806"
+    },
+    {
+      "id": "production-Р146.30",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4822"
+    },
+    {
+      "id": "production-Р146.30",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4823"
+    },
+    {
+      "id": "production-Р128.3D",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4839"
+    },
+    {
+      "id": "production-Р128.3D",
+      "key": "cost_per_machine_hour",
+      "value": 3000,
+      "cell": "D4840"
+    },
+    {
+      "id": "production-Р128.П",
+      "key": "cost_per_person_hour",
+      "value": 0,
+      "cell": "D4856"
+    },
+    {
+      "id": "production-Р128.П",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4857"
+    },
+    {
+      "id": "production-Р103.P08",
+      "key": "cost_per_person_hour",
+      "value": 2196.4607959711825,
+      "cell": "D4873"
+    },
+    {
+      "id": "production-Р103.P08",
+      "key": "cost_per_machine_hour",
+      "value": 100,
+      "cell": "D4874"
+    }
+  ],
+  "rates": [
+    {
+      "id": "internal-bending-9",
+      "name": "Гибка на ЧПУ листогибе стали 10мм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали 10мм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E7; Данные.xlsx · Перечень_работ!F9 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": 10,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-bending-10",
+      "name": "Гибка на ЧПУ листогибе стали 3мм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали 3мм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E8; Данные.xlsx · Перечень_работ!F10 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": 3,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-bending-11",
+      "name": "Гибка на ЧПУ листогибе стали 4мм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали 4мм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E9; Данные.xlsx · Перечень_работ!F11 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": 4,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-bending-12",
+      "name": "Гибка на ЧПУ листогибе стали 5мм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали 5мм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E10; Данные.xlsx · Перечень_работ!F12 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": 5,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-bending-13",
+      "name": "Гибка на ЧПУ листогибе стали 6мм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали 6мм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E11; Данные.xlsx · Перечень_работ!F13 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": 6,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-bending-14",
+      "name": "Гибка на ЧПУ листогибе стали 8мм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали 8мм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E12; Данные.xlsx · Перечень_работ!F14 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": 8,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-bending-15",
+      "name": "Гибка на ЧПУ листогибе стали до 3хмм",
+      "type": "bending",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "стали до 3хмм",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E13; Данные.xlsx · Перечень_работ!F15 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "гиб",
+      "thickness": null,
+      "rate": 100,
+      "pierceRate": 0,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 40,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-118",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 10мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 10мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E15; Данные.xlsx · Перечень_работ!F118 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 10,
+      "rate": 647.584541062802,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-119",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 2мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 2мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E16; Данные.xlsx · Перечень_работ!F119 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 2,
+      "rate": 104.8904538341158,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-120",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 3мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 3мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E17; Данные.xlsx · Перечень_работ!F120 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 3,
+      "rate": 164.2769607843137,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-121",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 4мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 4мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E18; Данные.xlsx · Перечень_работ!F121 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 4,
+      "rate": 223.7896494156928,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-122",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 5мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 5мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E19; Данные.xlsx · Перечень_работ!F122 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 5,
+      "rate": 284.3054082714741,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-123",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 6мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 6мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E20; Данные.xlsx · Перечень_работ!F123 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 6,
+      "rate": 357.4666666666666,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-124",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 8мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной 8мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E21; Данные.xlsx · Перечень_работ!F124 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 8,
+      "rate": 501.1214953271028,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-125",
+      "name": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной до 2мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой 3го класса точности аустенитной стали AISI-304 толщиной до 2мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E22; Данные.xlsx · Перечень_работ!F125 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": null,
+      "rate": 45.45608680908783,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-126",
+      "name": "Раскрой Ст3 толщиной 30мм на гидроабразивном станке",
+      "type": "waterjet",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой Ст3 толщиной 30мм на гидроабразивном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E23; Данные.xlsx · Перечень_работ!F126 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 30,
+      "rate": 1890.448717948718,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 300,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-129",
+      "name": "Раскрой листовой стали толщиной  до 2х мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной  до 2х мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E25; Данные.xlsx · Перечень_работ!F129 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": null,
+      "rate": 25,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-130",
+      "name": "Раскрой листовой стали толщиной 10мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 10мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E26; Данные.xlsx · Перечень_работ!F130 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 10,
+      "rate": 115.7182835820895,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-131",
+      "name": "Раскрой листовой стали толщиной 12мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 12мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E27; Данные.xlsx · Перечень_работ!F131 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 12,
+      "rate": 142.1776504297994,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-132",
+      "name": "Раскрой листовой стали толщиной 16мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 16мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E28; Данные.xlsx · Перечень_работ!F132 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 16,
+      "rate": 217.0603674540683,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-133",
+      "name": "Раскрой листовой стали толщиной 2мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 2мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E29; Данные.xlsx · Перечень_работ!F133 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 2,
+      "rate": 31.30994447248864,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-134",
+      "name": "Раскрой листовой стали толщиной 3мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 3мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E30; Данные.xlsx · Перечень_работ!F134 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 3,
+      "rate": 37.95318953648462,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-135",
+      "name": "Раскрой листовой стали толщиной 4мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 4мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E31; Данные.xlsx · Перечень_работ!F135 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 4,
+      "rate": 47.43785850860421,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-136",
+      "name": "Раскрой листовой стали толщиной 5мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 5мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E32; Данные.xlsx · Перечень_работ!F136 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 5,
+      "rate": 61.65506958250498,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-137",
+      "name": "Раскрой листовой стали толщиной 6мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 6мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E33; Данные.xlsx · Перечень_работ!F137 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 6,
+      "rate": 71.14998566102668,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-138",
+      "name": "Раскрой листовой стали толщиной 8мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 8мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E34; Данные.xlsx · Перечень_работ!F138 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 8,
+      "rate": 88.22901849217638,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-140",
+      "name": "Раскрой металлопроката на ЧПУ лазерном станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой металлопроката на ЧПУ лазерном станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E35; Данные.xlsx · Перечень_работ!F140 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": null,
+      "rate": 165.4,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-142",
+      "name": "Раскрой паронита на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой паронита на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E36; Данные.xlsx · Перечень_работ!F142 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": null,
+      "rate": 35.44285714285714,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-145",
+      "name": "Раскрой резины на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой резины на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E37; Данные.xlsx · Перечень_работ!F145 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": null,
+      "rate": 27.56666666666667,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    },
+    {
+      "id": "internal-191",
+      "name": "Раскрой листовой стали толщиной 20мм на лазерном ЧПУ станке",
+      "type": "laser",
+      "mode": "tariff",
+      "revision": 1,
+      "updatedAt": "",
+      "material": "Раскрой листовой стали толщиной 20мм на лазерном ЧПУ станке",
+      "source": "SHOP_DATA_refershed.xlsm · Ставки оборудования!E38; Данные.xlsx · Перечень_работ!F191 · внутренняя ставка; подготовка и минимум не включены",
+      "date": "",
+      "materialCode": "",
+      "equipment": "",
+      "quality": "",
+      "unit": "м.п.",
+      "thickness": 20,
+      "rate": 300,
+      "pierceRate": null,
+      "setup": 0,
+      "minimum": 0,
+      "hourRate": 200,
+      "consumables": 0,
+      "manual": null
+    }
+  ],
+  "exclusions": [
+    "Настройки отдельных изделий не импортируются в общий справочник",
+    "Более свежая норма GitHub для фанеры 4 мм сохранена: 2 прохода, 135 м/ч",
+    "Итоговые SUMIFS книги не импортируются: некоторые включают параметры отдельных изделий"
+  ]
+}

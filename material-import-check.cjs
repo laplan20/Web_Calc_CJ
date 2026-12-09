@@ -1,0 +1,43 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const core=require('./dist/material-import-core.js'),row={id:'supplier:1',name:'Материал',unit:'м²',price:null};
+assert.equal(core.rows([row])[0].price,null);assert.equal(core.rows([{...row,price:0}])[0].price,0);
+assert.equal(core.rows([{...row,sourcePack:6}])[0].sourcePack,6);assert.throws(()=>core.rows([{...row,sourcePack:0}]));
+for(const bad of [{...row,price:''},{...row,price:-1},{...row,price:Infinity},{...row,price:undefined},{...row,kind:'work'},{...row,id:'__proto__'},{...row,id:"bad'()"},{...row,mass:-1},{...row,estimate:{}},{...row,source:3}])assert.throws(()=>core.rows([bad]));
+assert.throws(()=>core.rows([row,row]));assert.throws(()=>core.rows({format:'other',materials:[row]}));
+assert.throws(()=>core.plan([{...row,kind:'work'}],[row]));assert.throws(()=>core.plan([{...row,kind:'material',unit:'шт.'}],[row]));
+const store=new Map(),storage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)};
+core.save(storage,[row],null);assert.equal(JSON.parse(storage.getItem(core.KEY))[0].price,null);
+const first=storage.getItem(core.KEY);core.save(storage,[{...row,price:0}],first);core.undo(storage);assert.equal(storage.getItem(core.KEY),first);
+assert.throws(()=>core.save(storage,[row],'stale'));assert.equal(storage.getItem(core.KEY),first);
+const write=storage.setItem;storage.setItem=(k,v)=>{if(k===core.RECOVERY)throw Error('quota');return write(k,v)};assert.throws(()=>core.save(storage,[row],first));assert.equal(storage.getItem(core.KEY),first);
+storage.setItem=(k,v)=>{if(k===core.KEY)throw Error('quota');return write(k,v)};assert.throws(()=>core.save(storage,[{...row,price:7}],first));assert.equal(storage.getItem(core.KEY),first);storage.setItem=write;
+// Reuse the browser loading fixture; execute the actual handlers against its DOM/storage.
+const smoke=fs.readFileSync('ui-smoke-check.cjs','utf8'),prefix=smoke.slice(0,smoke.indexOf('vm.runInContext(`(()=>'));
+let memory={rows:[],revision:0};const testDB={snapshot:async()=>structuredClone(memory),commit:async(rows,expected)=>{if(expected!==memory.revision)throw Error('stale');memory={rows:structuredClone(rows),revision:memory.revision+1,recovery:{rows:memory.rows}};return structuredClone(memory)}};
+const fixture=prefix.replace("for(const script of scripts){", "for(const script of scripts){if(script==='material-import.js')context.MaterialDB={create:()=>context.testDB,lock:task=>task()};");
+const {context,vm}=new Function('require','testDB',fixture.replace('context.navigator=', 'context.testDB=testDB;context.navigator=')+'\nreturn {context,vm};')(require,testDB);
+(async()=>{
+ await vm.runInContext('materialDatabaseReady',context);
+ vm.runInContext(`renderCatalog();if(!$('app').innerHTML.includes('Загрузить материалы JSON'))throw Error('Import entry absent');materialImportDialog();`,context);
+ const before=vm.runInContext('JSON.stringify(state)',context),original=vm.runInContext('CATALOG.find(c=>c.kind==="material"&&c.sourcePack>1)',context);
+ const incoming=[{id:original.id,name:'Обновлённый материал',unit:original.unit,price:0,source:'Поставщик',estimate:true},row];
+ context.importEvent={target:{files:[{size:400,text:async()=>JSON.stringify({format:'izdelie-materials',version:1,materials:incoming})}]}};
+ await vm.runInContext('materialImportPreview(importEvent)',context);
+ assert.match(vm.runInContext("$('materialImportPreview').innerHTML",context),/Добавится: <b>1/);
+ assert.equal(vm.runInContext('JSON.stringify(state)',context),before);
+ await vm.runInContext('materialImportApply()',context);
+ assert.equal(vm.runInContext('CATALOG.find(c=>c.id==="supplier:1").price',context),null);
+ context.testId=original.id;
+ assert.equal(vm.runInContext('CATALOG.find(c=>c.id===testId).price',context),0);
+ assert.match(vm.runInContext('lineFrom(CATALOG.find(c=>c.id===testId)).source',context),/Предварительная оценка/);
+ assert.equal(vm.runInContext('lineFrom(CATALOG.find(c=>c.id===testId)).basePrice',context),0);
+ assert.equal(vm.runInContext('lineFrom(CATALOG.find(c=>c.id===testId)).pack',context),original.sourcePack);
+ vm.runInContext('materialImportReload()',context);assert.equal(vm.runInContext('CATALOG.find(c=>c.id===testId).price',context),0);
+ assert.equal(vm.runInContext('JSON.stringify(state)',context),before);
+ await vm.runInContext('materialImportUndo()',context);assert.equal(vm.runInContext('CATALOG.find(c=>c.id===testId).price',context),original.price);
+ assert.equal(vm.runInContext('CATALOG.some(c=>c.id==="supplier:1")',context),false);
+ // Exported base material IDs and nullable numeric fields can be imported again.
+ context.download=(name,text)=>{const exported=JSON.parse(text);assert.doesNotThrow(()=>core.rows(exported));};
+ await vm.runInContext('materialImportExport()',context);await vm.runInContext('materialImportExport(true)',context);
+ console.log('Material JSON: validation, merge by ID, unit protection, unknown/zero price, recovery, storage failures, preview/apply/undo, persistence and export roundtrip passed.');
+})().catch(e=>{console.error(e);process.exitCode=1});

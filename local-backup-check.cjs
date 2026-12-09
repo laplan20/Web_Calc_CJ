@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+require('./dist/domain-schema.js');const materials=require('./dist/material-import-core.js'),core=require('./dist/local-backup-core.js');
+const calculation={version:1,name:'Изделие',code:'',client:'',notes:'',type:'МАФ',scope:'Изготовление',qty:1,overhead:7,transport:6,markup:40,vat:22,lines:[]};
+const row={id:'Насыпные материалы:3',name:'Материал',unit:'м³',price:null};
+const backup={format:'izdelie-full-backup',version:5,date:'2026-12-03',materials:[row,{...row,id:'local:zero',price:0}],data:{'izdelie-state':JSON.stringify(calculation),'izdelie-quote-draft-v2':JSON.stringify({id:'draft',subject:'Черновик',items:[{id:'item',calculation}]}),'izdelie-client-cost-display-v1':'"sections"'}};
+const clean=core.validate(backup);assert.equal(clean.materials[0].price,null);assert.equal(clean.materials[1].price,0);assert.equal(JSON.parse(clean.data['izdelie-state']).markup,40);
+assert.deepEqual(core.validate({...backup,materials:[]}).materials,[]);
+for(const bad of [{...backup,version:4},{...backup,materials:[{...row,price:''}]},{...backup,materials:[row,row]},{...backup,data:{'unknown':'{}'}},{...backup,data:{'izdelie-state':'{}'}},{...backup,data:{'izdelie-client-cost-display-v1':'"other"'}},{...backup,data:{'izdelie-quote-draft-v2':'{}'}}])assert.throws(()=>core.validate(bad));
+assert.equal(materials.rows(Array.from({length:10001},(_,i)=>({...row,id:'large:'+i}))).length,10001);
+assert.throws(()=>materials.rows(Array(materials.MAX_ROWS+1)));assert.ok(materials.MAX_BYTES>5*1024*1024);assert.ok(core.MAX_BYTES>materials.MAX_BYTES);
+assert.throws(()=>materials.rows([{...row,id:' leading-space'}]));
+console.log('PASS: v5 full backup validation; working calculation/quote/preferences; zero/null; built-in IDs; empty catalog; malformed sections; over 10,000 materials and file-size policies.');

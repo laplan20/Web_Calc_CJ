@@ -1,0 +1,28 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),Module=require('node:module');
+const harness=fs.readFileSync('production-ui-check.cjs','utf8'),boundary=harness.indexOf('\nrun(`');
+const scenarios=`
+run('state=blank();state.name="Тестовое изделие";state.qty=3;state.requiredServices={};state.lines=[...["production","installation","design"].map((category,i)=>({...lineFrom(CATALOG.find(c=>c.kind==="work")),id:"public-"+i,catalogId:"",group:category,name:category,qty:2,price:100*(i+1),scope:"batch",costCategory:category,confirmed:true}))];quoteDraft=newQuoteDraft();quoteDraft.discount=7;quoteDraft.items=[{id:"item",name:state.name,description:"Комплектация",qty:3,override:null,calculation:structuredClone(state)}];');
+const calculationBefore=run('JSON.stringify(state)');
+run('mode="client";setClientCostDisplay("total")');
+assert.ok(elements.get('app').innerHTML.includes('client-cost-display'));
+assert.equal(run('JSON.stringify(state)'),calculationBefore,'Display setting must not alter calculation or approval');
+assert.equal(JSON.parse(store.get('izdelie-client-cost-display-v1')),'total');
+assert.equal(run('clientDocument(CostEngine.calculate(state)).split("<tbody>")[1].split("</tbody>")[0].split("<tr>").length-1'),1);
+run('quoteDraft.costDisplay="total";const unified=BusinessCore.publicDocument(quoteDraft,{},CostEngine.calculate);quoteDraft.costDisplay="sections";const detailed=BusinessCore.publicDocument(quoteDraft,{},CostEngine.calculate);');
+assert.equal(run('unified.items.length'),1);assert.equal(run('detailed.items.length'),3);
+assert.equal(run('unified.total'),run('detailed.total'),'Discount must preserve the same final price');
+assert.equal(run('unified.items[0].name'),'Тестовое изделие');
+assert.ok(!/public-|costCategory|calculation|plannedCost|sourceParameters/.test(run('JSON.stringify(unified)')),'Client export contains no internal calculations');
+run('quoteDraft.items[0].override=1234.56;quoteDraft.costDisplay="total";const customUnified=BusinessCore.publicDocument(quoteDraft,{},CostEngine.calculate);quoteDraft.costDisplay="sections";const customDetailed=BusinessCore.publicDocument(quoteDraft,{},CostEngine.calculate);');
+assert.equal(run('customUnified.total'),run('customDetailed.total'),'Manual price must survive either view');
+run('quoteDraft.items[0].override=0;quoteDraft.costDisplay="total";');assert.equal(run('BusinessCore.publicDocument(quoteDraft,{},CostEngine.calculate).total'),0);
+run('setQuoteCostDisplay("total");renderQuote()');assert.equal(JSON.parse(store.get('izdelie-quote-draft-v2')).costDisplay,'total');assert.ok(elements.get('app').innerHTML.includes('quote-cost-display'));
+run('const savedWrite=writeJSON;writeJSON=()=>false;setQuoteCostDisplay("sections");writeJSON=savedWrite;');assert.equal(run('quoteDraft.costDisplay'),'total','Failed preference save restores previous draft');
+run('issuedView={document:structuredClone(unified),version:1};setClientCostDisplay("sections");renderIssued()');assert.equal(run('JSON.stringify(getIssued().document)'),run('JSON.stringify(unified)'),'Issued document stays immutable');
+run('state.engineVersion="production-v1";const sectionResult={total:1400,scopeTotals:{site_installation:200,product_design:100},rows:[{production:{definition:{scope:"site_installation"}}},{production:{definition:{scope:"product_design"}}}]};const productionSections=reviewPublicRows(state,sectionResult);');
+assert.equal(run('productionSections[0].total'),980);assert.equal(run('productionSections[1].total'),280);assert.equal(run('productionSections[2].total'),140);
+run('state=blank();mode="internal";productionResult()');assert.ok(elements.get('app').innerHTML.includes('Для заказчика'));
+run('mode="client";productionResult()');assert.ok(elements.get('app').innerHTML.includes('client-cost-display'));
+console.log('PASS: client total/sections, unchanged calculation, discounts/manual/zero prices, safe export, saved preference, write rollback, immutable issued quotes and production sections.');
+`;
+const check=new Module(__filename+'-harness',module);check.filename=__filename+'-harness';check.paths=module.paths;check._compile(harness.slice(0,boundary)+scenarios,check.filename);

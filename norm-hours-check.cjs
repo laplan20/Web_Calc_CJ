@@ -1,0 +1,21 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),Module=require('node:module');
+const harness=fs.readFileSync('production-ui-check.cjs','utf8'),boundary=harness.indexOf('\nrun(`');
+const scenarios=`
+run('state=blank();page=2;const drawing=lineFrom(CATALOG.find(c=>c.id==="Перечень_работ:89"));drawing.qty=2;drawing.scope="batch";state.lines=[drawing];');
+assert.equal(run('ProductionWorkCore.normHours(drawing).enabled'),false,'Пустой физический объём не должен включать автоматический расчёт часов');
+assert.equal(run('CostEngine.calculate(state).rows[0].qty'),2);
+assert.equal(run('CostEngine.calculate(state).rows[0].amount'),4162);
+run('editLine(drawing.id);for(const key of ["name","unit","group","date","physicalUnit","qty","price","reserve","pack","mass","physicalQuantity","productivity","scope","allocation","workshop"])$("l-"+key).value=drawing[key]??"";$("l-confirmed").checked=false;$("reviewPricing").value="cost";$("reviewCategory").value="design";$("reviewNorm").value="2 часа";$("l-category").value="design";commitLine({preventDefault(){}},drawing.id);');
+assert.equal(run('state.lines[0].qty'),2);assert.equal(run('CostEngine.calculate(state).rows[0].amount'),4162);
+run('const workHtml=workRowsHTML(CostEngine.calculate(state).rows);');assert.ok(run('workHtml.includes("2 н·ч")'),'Таблица должна показывать введённые 2 часа');
+assert.equal(JSON.parse(store.get('izdelie-state')).lines[0].qty,2);
+run('drawing.physicalQuantity=160;');assert.equal(run('CostEngine.calculate(state).rows[0].qty'),2);
+run('drawing.physicalQuantity=80;');assert.equal(run('CostEngine.calculate(state).rows[0].amount'),2081);
+run('drawing.physicalQuantity=0;');assert.equal(run('CostEngine.calculate(state).rows[0].amount'),0,'Явный нулевой физический объём сохраняет своё значение');
+run('drawing.physicalQuantity=null;drawing.scope="unit";state.qty=3;');assert.equal(run('CostEngine.calculate(state).rows[0].amount'),12486);
+for(const quantity of [null,undefined,'',NaN])assert.equal(run('ProductionWorkCore.normHours({...drawing,physicalQuantity:'+ (quantity===undefined?'undefined':Number.isNaN(quantity)?'NaN':JSON.stringify(quantity))+'}).enabled'),false);
+run('const archivedDrawing=CalculationArchive.capture(state);archivedDrawing.archive.result.rows[0].qty=0;archivedDrawing.archive.result.rows[0].amount=0;');
+assert.equal(run('CalculationArchive.result(archivedDrawing).rows[0].amount'),0,'Сохранённый архивный результат не пересчитывается');
+console.log('PASS: manual drawing hours survive editor/save/render, missing physical quantity, explicit zero, automatic norms and batch/unit totals.');
+`;
+const check=new Module(__filename+'-harness',module);check.filename=__filename+'-harness';check.paths=module.paths;check._compile(harness.slice(0,boundary)+scenarios,check.filename);

@@ -1,0 +1,9 @@
+{
+  "records": 3445,
+  "changed": 1834,
+  "sha256": "ed29cae8d9feef718f2d2eaf52362cad38577a62aab56409d737b42c77f1c100",
+  "files": {
+    "dist/catalog.js": "45099ba25a5e6a44efbd7cca1366efa512951715aa8746ddad27b962af590735",
+    "dist/metal-catalog.js": "838ac89accad13230b643e0d664dd458cbf0c0940573c515ba4cb85d8c108a67"
+  }
+}
