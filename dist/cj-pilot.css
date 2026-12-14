@@ -1,0 +1,3 @@
+.cj-pilot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem;border:0;padding:0;margin:0 0 .75rem;min-inline-size:0}
+.cj-pilot-field{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.cj-pilot-field input,.cj-pilot-field select{width:100%;min-width:0}

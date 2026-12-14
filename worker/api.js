@@ -1,3 +1,4 @@
+import {productionFactsApi} from './production-facts.js';
 import '../dist/domain-schema.js';
 import '../dist/record-protocol.js';
 import {recordsApi,recordSnapshot} from './records.js';
@@ -7,6 +8,10 @@ export async function api(request,env){
  if(!env.DB)return json({error:'Хранилище ещё не подключено'},503);
  const url=new URL(request.url);
  try{
+ if(url.pathname==='/api/production-facts')return await productionFactsApi(request,env,json);
+ // Enabling the journal identity binding must not expose the owner's financial database.
+ if(env.CJ_FACT_AUTH && (await env.CJ_FACT_AUTH.resolve(request))?.role!=='owner')
+   return json({error:'Требуется доступ владельца'},403);
  if(url.pathname==='/api/records')return await recordsApi(request,env,json);
  if(url.pathname==='/api/health')return json({storage:true,revision:(await env.DB.prepare('SELECT rev FROM app_state WHERE id = 1').first())?.rev||0});
  if(request.method==='GET'&&url.pathname==='/api/state'){if(await env.DB.prepare('SELECT migrated FROM record_meta WHERE id=1').first())return json(await recordSnapshot(env));const row=await env.DB.prepare('SELECT payload,rev,updated_at FROM app_state WHERE id = 1').first();return json({revision:row?.rev||0,updatedAt:row?.updated_at||null,data:row?JSON.parse(row.payload):{}})}

@@ -15,6 +15,13 @@
       "when": 1792454400000,
       "tag": "0001_record_storage",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797206400000,
+      "tag": "0002_production_facts",
+      "breakpoints": true
     }
   ]
 }
