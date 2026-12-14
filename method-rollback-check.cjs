@@ -7,7 +7,12 @@ const renderRefactor=require('./tests/fixtures/ui-render-refactor.json');
 const lifecycleRefactor=require('./tests/fixtures/ui-lifecycle-refactor.json');
 function originalUI(file){
  let source=fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n');
- // Installation groups calculated rows without changing the price methodology.
+ // Restore only the approved client presentation bridge before comparing the old layout.
+ for(const patch of require('./tests/fixtures/quote-measure-ui-edit.json')[file]||[]){
+  assert.equal(source.split(patch.current).length,2,'Reviewed measured quote presentation: '+file);
+  source=source.replace(patch.current,patch.previous);
+ }
+
  for(const patch of [...(require('./tests/fixtures/installation-ui-edits.json')[file]||[])].reverse()){
   assert.equal(source.split(patch.current).length,2,'Reviewed installation presentation: '+file);
   source=source.replace(patch.current,patch.previous);
